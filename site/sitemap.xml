@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Placeholder domain https://professional-standard.vercel.app — confirm at deploy time, then re-run
+<!-- Placeholder domain https://professional-standard-lukepalys-projects.vercel.app — confirm at deploy time, then re-run
      site/tools/build_topics.py with the real DOMAIN. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://professional-standard.vercel.app/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://professional-standard.vercel.app/topics/site-launch.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://professional-standard.vercel.app/topics/responsive.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://professional-standard.vercel.app/topics/language-i18n.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://professional-standard.vercel.app/topics/privacy-legal.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://professional-standard.vercel.app/topics/desktop-release.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://professional-standard.vercel.app/topics/motion.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://professional-standard.vercel.app/topics/writing-anti-generic.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://professional-standard.vercel.app/topics/verification-proof.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://professional-standard.vercel.app/topics/project-hygiene.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://professional-standard.vercel.app/privacy.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://professional-standard-lukepalys-projects.vercel.app/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://professional-standard-lukepalys-projects.vercel.app/topics/site-launch.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://professional-standard-lukepalys-projects.vercel.app/topics/responsive.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://professional-standard-lukepalys-projects.vercel.app/topics/language-i18n.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://professional-standard-lukepalys-projects.vercel.app/topics/privacy-legal.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://professional-standard-lukepalys-projects.vercel.app/topics/desktop-release.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://professional-standard-lukepalys-projects.vercel.app/topics/motion.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://professional-standard-lukepalys-projects.vercel.app/topics/writing-anti-generic.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://professional-standard-lukepalys-projects.vercel.app/topics/verification-proof.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://professional-standard-lukepalys-projects.vercel.app/topics/project-hygiene.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://professional-standard-lukepalys-projects.vercel.app/privacy.html</loc><lastmod>2026-12-19</lastmod></url>
 </urlset>

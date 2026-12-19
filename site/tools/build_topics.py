@@ -18,7 +18,7 @@ ROOT = SITE.parent
 HUMAN = ROOT / "human"
 
 # Placeholder canonical domain — confirm at deploy time, then re-run.
-DOMAIN = "https://professional-standard.vercel.app"
+DOMAIN = "https://professional-standard-lukepalys-projects.vercel.app"
 # Assumed repo location (no git remote exists yet) — confirm before publishing.
 REPO = "https://github.com/lucsdevgg/professional-standard"
 LASTMOD = "2026-12-19"

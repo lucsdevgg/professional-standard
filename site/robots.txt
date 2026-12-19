@@ -4,4 +4,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://professional-standard.vercel.app/sitemap.xml
+Sitemap: https://professional-standard-lukepalys-projects.vercel.app/sitemap.xml
