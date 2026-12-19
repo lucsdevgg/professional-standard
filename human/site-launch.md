@@ -9,6 +9,35 @@ Rule of thumb: **check everything, add only what the site's real behaviour
 requires.** A checklist is not a licence to
 add trackers, banners, or pages the site does not need.
 
+## The public URL is part of the product
+
+A clean, short public URL is part of the standard, not a cosmetic extra.
+It is the address people copy, share, bookmark, and judge before the page
+even loads. A site that works perfectly behind an ugly platform-generated
+address is not finished.
+
+Never deliver, as the final public link, an address carrying a team or
+organisation suffix (for example `project-team-name-projects.vercel.app`),
+a preview or branch name, or a deployment hash. Those are internal or
+temporary addresses the platform generated for its own bookkeeping; they
+are not the project's public home, and presenting one as the finished link
+makes the project look unfinished no matter how good the page behind it is.
+
+If the ideal name is already taken, do not accept the ugly default. Choose
+a clean, short alias instead — a brief suffix that still reads as the
+project's own name, such as `name-lg` — or use a custom domain, which is
+the owner's decision. Short and clean beats exact-but-cluttered.
+
+Everything that names the site's address must point at that one clean
+domain: the canonical link and `og:url` on every page, every `<loc>` in
+`sitemap.xml`, the `Sitemap:` line in `robots.txt`, and any canonical
+reference in `llms.txt`. If any of them still names the team-suffix,
+preview, or hash address, search engines and shared links will keep
+teaching people the wrong address.
+
+**An ugly link means not done.** Fix the alias first, verify the clean
+address serves the site, and only then announce the launch.
+
 ## The four files
 
 ### `robots.txt` — directions for crawlers
@@ -69,11 +98,14 @@ official address, with no SEO work on the legacies and no redirect loop.
 One canonical home, every old link still landing somewhere true.
 
 The same logic applies to domains: a platform subdomain such as
-`*.vercel.app` is fine to launch on. A custom domain is a deliberate owner
-decision, not an automatic step — and when it happens, the old address
-redirects to the new one so existing links keep working. HTTPS works
-everywhere; the `www`/non-`www` choice is made once and the other variant
-redirects to it.
+`*.vercel.app` is fine to launch on **only when it is clean and short** —
+the project's own name, or a clean short alias such as `name-lg`. A
+platform address carrying a team suffix, preview name, or deployment hash
+is never the final public link (see "The public URL is part of the
+product" above). A custom domain is a deliberate owner decision, not an
+automatic step — and when it happens, the old address redirects to the
+new one so existing links keep working. HTTPS works everywhere; the
+`www`/non-`www` choice is made once and the other variant redirects to it.
 
 ## Speed is part of launch, not an afterthought
 
@@ -121,14 +153,25 @@ after redeploying and verifying the live URL returns 200.
 
 Before announcing:
 
-1. Open the live site — not the preview — on a phone and a desktop.
+1. Open the live site at its clean canonical address — not a preview,
+   team-suffix, or hash address — on a phone and a desktop. If the only
+   address available is an ugly platform-generated one, the launch is not
+   done yet.
 2. Click every main link; check external links go where they claim to go.
-3. Fetch `robots.txt`, `sitemap.xml`, and `llms.txt` at the live address.
+3. Fetch `robots.txt`, `sitemap.xml`, and `llms.txt` at the clean live
+   address, and confirm the canonical link, `og:url`, sitemap entries,
+   and the `robots.txt` `Sitemap:` line all name that same clean domain —
+   with no occurrence of the old or platform-generated address left.
 4. Read the title and description as they would appear in a search result
    or a shared link.
 
 ## Common mistakes
 
+- **Delivering the platform's generated address as the final link.** A
+  team-suffix, preview, or deployment-hash URL says "unfinished" before
+  the page loads. Attach a clean, short alias (or a custom domain, by the
+  owner's decision), point canonical/`og:url`/sitemap/`robots.txt` at it,
+  and only then call the launch done.
 - **Copy-pasting another project's files.** A `llms.txt` or meta description
   that describes a different product is worse than none: it teaches
   machines a lie with confidence.
