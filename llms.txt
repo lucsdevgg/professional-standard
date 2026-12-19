@@ -1,0 +1,30 @@
+# Professional Standard
+
+> A living guide to shipping software that looks, reads, and behaves like a
+> big company made it, without losing the project's essence. Every rule was
+> earned shipping real projects (Atlas, GalaxyCut, GalaxyEdition, Lia).
+> Two doors: human/ teaches people why and how; ai/ gives agents executable
+> rules, checklists, and proof criteria.
+
+## For agents
+
+- [Agent entry point](ai/AGENTS.md): how to apply this standard to a project
+- [Site launch](ai/site-launch.md): llms.txt, robots.txt, sitemap.xml, title/meta, truthful and live-verified
+- [Responsive](ai/responsive.md): beautiful at every proportion, verified across sizes
+- [Language & i18n](ai/language-i18n.md): English default, first-use language menu, saved choice
+- [Privacy & legal](ai/privacy-legal.md): proportional, true to the code, never copy-pasted
+- [Desktop release](ai/desktop-release.md): real installer, never source-only
+- [Motion](ai/motion.md): function-anchored, visually proven before it ships
+- [Writing anti-generic](ai/writing-anti-generic.md): name the default, escape via project specifics
+- [Verification & proof](ai/verification-proof.md): done only when the visible state proves it
+- [Project hygiene](ai/project-hygiene.md): legacies redirect, old projects never deleted unproven
+
+## For people
+
+- [Human guides](human/): the same topics taught with examples and common mistakes
+
+## Meta
+
+- Author: Lucas Gabriel (lucsdevgg)
+- License: CC-BY-4.0
+- Companion: Atlas, the agent reference house — https://atlas-lg.vercel.app
