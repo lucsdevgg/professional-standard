@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Language &amp; i18n: English first, choice respected — Professional Standard</title>
+<meta name="description" content="English first by default, other languages through a first-use menu with the choice saved and changeable later in settings.">
+<link rel="canonical" href="https://professional-standard.vercel.app/topics/language-i18n.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Language &amp; i18n: English first, choice respected — Professional Standard">
+<meta property="og:description" content="English first by default, other languages through a first-use menu with the choice saved and changeable later in settings.">
+<meta property="og:url" content="https://professional-standard.vercel.app/topics/language-i18n.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23f5c518'/%3E%3Cpath d='M10 44h44M14 44V30M24 44V36M34 44V26M44 44V36M52 44V30' stroke='%23141414' stroke-width='5' stroke-linecap='square'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+/* Apply the theme saved on the home page before first paint. */
+(function(){try{var t=localStorage.getItem('ps-theme');
+if(t)document.documentElement.dataset.theme=t;}catch(e){}})();
+</script>
+</head>
+<body>
+<header class="topbar">
+<div class="wrap topbar-in">
+<a class="brand" href="../index.html" aria-label="Professional Standard — home">
+<span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+<span class="brand-text">Professional<strong>Standard</strong></span>
+</a>
+<nav class="nav" aria-label="Main">
+<a href="../index.html">Home</a>
+<a href="https://github.com/lucsdevgg/professional-standard">GitHub</a>
+</nav>
+</div>
+<div class="ruler" aria-hidden="true"></div>
+</header>
+<main class="wrap prose">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../index.html">&larr; All topics</a>
+</nav>
+<article>
+<h1 id="language-i18n-english-first-choice-respected">Language &amp; i18n: English first, choice respected</h1>
+<p>Every app starts in English — originally and by default — and other languages arrive through a professional first-use language menu. That is the standard. It sounds simple; the details are where projects usually cheat.</p>
+<h2 id="why-english-first">Why English first</h2>
+<p>English is the working language of software: documentation, error messages, libraries, and the widest audience all speak it. Building English-first means the product is born ready for anyone, and translations are additions with the same care — not an afterthought bolted onto a local-only app.</p>
+<p>It also keeps the project&#x27;s houses in order. The public site speaks English; documents can carry Portuguese where they serve Brazilian readers. A documentation site illustrates the split: the site itself in English, Portuguese only in documents such as <code>README.pt-BR.md</code>, while the product surface stays English.</p>
+<h2 id="the-first-use-menu">The first-use menu</h2>
+<p>On first use, the app presents a professional language menu — a real, designed choice, not a tiny flag icon hiding in a corner. The person picks, and:</p>
+<ul><li>The choice is <strong>saved</strong> (for example in <code>localStorage</code>), so the menu does not greet them again on every visit.</li><li>A <strong>settings button</strong> lets them change language later, at any time.</li><li>The selector <strong>never sits on top of the app logo</strong>. Identity and controls do not fight for the same pixels, at any screen size.</li></ul>
+<p>First use means first use: do not re-ask what was already answered, and do not bury the way back. Choice saved, change always available.</p>
+<h2 id="translations-are-whole-not-decorative">Translations are whole, not decorative</h2>
+<p>A language option that translates the menu but leaves dialogs, errors, and empty states in English is a broken promise. When a language ships, the whole visible surface ships in it — including titles and meta descriptions, which belong in the page&#x27;s own language.</p>
+<p>And write each language like a person. The anti-generic rule crosses languages: a sentence that could move to another project unchanged is generic in any tongue. Translate meaning and concrete detail, not word shapes; a literal translation of a cliché is still a cliché.</p>
+<h2 id="the-conscious-exception-when-the-user-is-the-language">The conscious exception: when the user is the language</h2>
+<p>English-first is the default, not a religion. When a real, known user needs another language, that need wins — consciously, and recorded as an exception.</p>
+<p>Worked example: a Libras (Brazilian Sign Language) teacher app built for a known Brazilian user is in Brazilian Portuguese on purpose. Its user is Brazilian, the subject is a Brazilian language, and English-first would serve nobody. The code and README stay in technical English; the product speaks to its person. That is the difference between an exception and sloppiness: the exception can explain itself in one sentence.</p>
+<h2 id="renames-and-old-language-projects">Renames and old-language projects</h2>
+<p>Moving a project to English (or to a new name) does not license deleting the old Portuguese project or repository in the same pass. Rename where possible, keep the old one alive until the new one is verified live, and decide the old one&#x27;s fate only with the owner&#x27;s OK and proof beside it. Old links, old users, and old search results deserve a redirect, not a 404 — the same rule as legacy sites: a legacy address redirects to the official project instead of competing with it or vanishing.</p>
+<h2 id="done-means-verified-in-each-language">Done means verified in each language</h2>
+<p>Language work is done only when the visible state proves it:</p>
+<ol><li>First visit shows the language menu, designed and unobstructed.</li><li>Choosing a language applies it everywhere visible — menus, dialogs, errors, empty states, title/meta.</li><li>Reloading keeps the choice; the settings button changes it back.</li><li>The selector never overlaps the logo at any screen size.</li><li>Each shipped language is checked at phone and desktop proportions, because translated text is longer or shorter and layouts notice.</li></ol>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Selector over the logo.</strong> Check it on a real device at every size.</li><li><strong>Asking every visit.</strong> A choice that is not saved is not a choice, it is a toll booth.</li><li><strong>No way back.</strong> First-use menu without a settings button traps people in a misclick.</li><li><strong>Half-translated surfaces.</strong> Menus translated, errors forgotten.</li><li><strong>Deleting the old-language project during the rename.</strong> Keep it until the new one is verified; fate decided with proof and the owner&#x27;s OK.</li><li><strong>Treating the exception as the rule.</strong> A sign-language app is Portuguese because its user is; that does not make every app Portuguese by default — and the reverse is also true: the default never overrules a known real user.</li></ul>
+</article>
+<aside class="agent-door">
+<h2>For AI agents</h2>
+<p>The same standard as executable rules, checklists and proof criteria:
+<a href="https://github.com/lucsdevgg/professional-standard/blob/main/ai/language-i18n.md">ai/language-i18n.md</a> in the repository.
+Source of this page: <a href="https://github.com/lucsdevgg/professional-standard/blob/main/human/language-i18n.md">human/language-i18n.md</a>.</p>
+</aside>
+<nav class="topic-nav" aria-label="Topics">
+<a rel="prev" href="responsive.html">&larr; Responsive</a>
+<a href="../index.html">All topics</a>
+<a rel="next" href="privacy-legal.html">Privacy & legal &rarr;</a>
+</nav>
+</main>
+<footer class="footer">
+<div class="ruler" aria-hidden="true"></div>
+<div class="wrap footer-in">
+<a class="brand brand-small" href="../index.html" aria-label="Professional Standard — home">
+<span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+<span class="brand-text">Professional<strong>Standard</strong></span>
+</a>
+<nav class="footer-nav" aria-label="Footer">
+<a href="../index.html">Home</a>
+<a href="../privacy.html">Privacy</a>
+<a href="https://github.com/lucsdevgg/professional-standard">GitHub</a>
+</nav>
+<p class="footer-note">A living guide by Lucas Gabriel
+(<a href="https://github.com/lucsdevgg">lucsdevgg</a>).
+Licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a>.</p>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project hygiene: old things redirect, nothing vanishes silently — Professional Standard</title>
+<meta name="description" content="Old projects redirect instead of competing, renames keep the old alive until the new is proven, and nothing vanishes silently.">
+<link rel="canonical" href="https://professional-standard.vercel.app/topics/project-hygiene.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Project hygiene: old things redirect, nothing vanishes silently — Professional Standard">
+<meta property="og:description" content="Old projects redirect instead of competing, renames keep the old alive until the new is proven, and nothing vanishes silently.">
+<meta property="og:url" content="https://professional-standard.vercel.app/topics/project-hygiene.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23f5c518'/%3E%3Cpath d='M10 44h44M14 44V30M24 44V36M34 44V26M44 44V36M52 44V30' stroke='%23141414' stroke-width='5' stroke-linecap='square'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+/* Apply the theme saved on the home page before first paint. */
+(function(){try{var t=localStorage.getItem('ps-theme');
+if(t)document.documentElement.dataset.theme=t;}catch(e){}})();
+</script>
+</head>
+<body>
+<header class="topbar">
+<div class="wrap topbar-in">
+<a class="brand" href="../index.html" aria-label="Professional Standard — home">
+<span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+<span class="brand-text">Professional<strong>Standard</strong></span>
+</a>
+<nav class="nav" aria-label="Main">
+<a href="../index.html">Home</a>
+<a href="https://github.com/lucsdevgg/professional-standard">GitHub</a>
+</nav>
+</div>
+<div class="ruler" aria-hidden="true"></div>
+</header>
+<main class="wrap prose">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../index.html">&larr; All topics</a>
+</nav>
+<article>
+<h1 id="project-hygiene-old-things-redirect-nothing-vanishes-silently">Project hygiene: old things redirect, nothing vanishes silently</h1>
+<h2 id="why">Why</h2>
+<p>Projects accumulate past lives: a renamed app, a legacy deployment still answering on an old address, a Portuguese-named repo from before the English-first standard, a duplicate that shares the official repository. Each old thing is either a signpost or a trap. A signpost sends whoever arrives — a person with an old link, an installed app checking for updates, a search engine — to the official project. A trap serves stale content, splits the audience, or, worst of all, loops forever.</p>
+<p>The other half of hygiene is restraint. Deleting is the one operation that cannot be undone by a later, better idea. The standing rule: an old project is not deleted in a rename pass. Rename where possible, keep the old alive until the new one is verified, and decide the old one&#x27;s fate only with the owner&#x27;s OK and the proof beside it. A broad instruction to &quot;do everything&quot; is never a blank cheque for the irreversible.</p>
+<h2 id="how">How</h2>
+<ol><li><strong>Inventory before touching.</strong> List what exists — repos, deployments, domains, update feeds — and classify each: official, legacy, infra, private/in-progress, family. Know which house each thing belongs to before moving it; professional profile, channel brand, and family projects are separate houses and are not mixed.</li><li><strong>Legacies redirect to the official project.</strong> The old address keeps answering, but only to send people onward, preserving path and query so deep links still land somewhere sensible. Verify live: old URL → official URL, no stale content served.</li><li><strong>Mind the shared-repo loop.</strong> If the legacy deployment is built from the same repository as the official one, an unconditional redirect rule also fires on the official address and loops forever. Condition the redirect on the host: only the legacy hostname redirects; the official hostname serves normally. Then verify both directions live.</li><li><strong>Renames keep the old alive until the new is proven.</strong> New name, new repo, new domain go up and are verified in the visible state (see <code>verification-proof.md</code>) while the old still works. Only then, with the owner&#x27;s explicit OK, is the old retired. This applies to language renames too: an old Portuguese project is renamed to English where possible, never deleted to make the list look clean.</li><li><strong>Move the invisible wiring with the name.</strong> Update feeds, download links, release history, README references, avatars, aliases for the old domain. A rename that only changes the sign on the door strands installed copies and old links.</li><li><strong>Respect the do-not-touch list.</strong> Private in-progress projects and family projects stay exactly as they are unless the owner asks. Deletions the owner does approve are verified gone (404 / absent), and reported with what each thing was — including whether it had a repo at all, since the repo is the code&#x27;s home and the deployment is only the storefront.</li><li><strong>Keep provenance.</strong> Old names in archives and history are records, not dirt. Historical documents stay labelled as archives; credits and licenses travel with adapted work.</li></ol>
+<h2 id="worked-examples">Worked examples</h2>
+<p><strong>Legacy redirects, host-conditioned.</strong> Two legacy deployments of a media editor are made to redirect to the official site, preserving path and query, and verified live with no loop. The catch: one legacy deployment is built from the same repository as the official site, so an unconditional redirect would break the official site itself. The redirect is therefore conditioned on the host — it fires only on the legacy hostname.</p>
+<p><strong>An account rename.</strong> A username change across code-hosting and deployment platforms means: profile repository renamed, READMEs updated, portfolio live at the new domain with the old domain kept as an alias, dependent sites republished under the new name, avatar copied over. Two restraints apply: a team slug that other things depend on is explicitly not renamed, and a social handle that was not part of the decision stays untouched. A rename is a list of things that change and things that must not — both halves need the owner&#x27;s word.</p>
+<p><strong>An app rename.</strong> A desktop editor is renamed everywhere, including inside the app. Repositories are renamed, the release history is migrated, the update feed is switched, collaborators are notified, and only then is the old releases repository retired. If the old name is reassigned to a feature inside a separate product, that reassignment is deliberate and documented, with code and data preserved. Names are reassigned deliberately, not dropped.</p>
+<p><strong>Language renames without deletions.</strong> A queue of projects named in another language is renamed to English equivalents — each rename verified live, nothing deleted. A name may be deliberately kept, for example to preserve a collaborator&#x27;s credit and fork. Items that cannot be processed yet stay queued for one-by-one retry with the owner, rather than being forced or dropped.</p>
+<p><strong>Deletions, done as decisions.</strong> In a cleanup pass, obsolete deployments are deleted only by explicit owner decision and verified gone — including checking whether each one had a repository at all, since a deployment-only project is a storefront with no code home. In the same pass, a private in-progress project and a family project are left exactly as they are. That contrast is the standard: delete with a decision and proof, or leave alone — never tidy by vibes.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Deleting the old project to celebrate the new one</strong>, before the new one is verified live and the owner has said the word.</li><li><strong>Unconditional redirect on a shared repo</strong> — the official site starts redirecting to itself.</li><li><strong>Renaming the visible name and forgetting the wiring:</strong> update feed, old-domain alias, release history, download links.</li><li><strong>Renaming what was told to stay</strong> (team slug, handle, a name kept for a collaborator&#x27;s credit) because consistency looked tidier.</li><li><strong>Serving stale legacy content</strong> instead of redirecting, splitting users between two versions of the truth.</li><li><strong>Treating archives as clutter</strong> and erasing provenance, credits, or the old-name occurrences that record where things came from.</li><li><strong>Reporting a deletion without verifying it</strong> — or deleting a deployment without checking whether a repo (the code&#x27;s home) exists.</li></ul>
+</article>
+<aside class="agent-door">
+<h2>For AI agents</h2>
+<p>The same standard as executable rules, checklists and proof criteria:
+<a href="https://github.com/lucsdevgg/professional-standard/blob/main/ai/project-hygiene.md">ai/project-hygiene.md</a> in the repository.
+Source of this page: <a href="https://github.com/lucsdevgg/professional-standard/blob/main/human/project-hygiene.md">human/project-hygiene.md</a>.</p>
+</aside>
+<nav class="topic-nav" aria-label="Topics">
+<a rel="prev" href="verification-proof.html">&larr; Verification & proof</a>
+<a href="../index.html">All topics</a>
+<span></span>
+</nav>
+</main>
+<footer class="footer">
+<div class="ruler" aria-hidden="true"></div>
+<div class="wrap footer-in">
+<a class="brand brand-small" href="../index.html" aria-label="Professional Standard — home">
+<span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+<span class="brand-text">Professional<strong>Standard</strong></span>
+</a>
+<nav class="footer-nav" aria-label="Footer">
+<a href="../index.html">Home</a>
+<a href="../privacy.html">Privacy</a>
+<a href="https://github.com/lucsdevgg/professional-standard">GitHub</a>
+</nav>
+<p class="footer-note">A living guide by Lucas Gabriel
+(<a href="https://github.com/lucsdevgg">lucsdevgg</a>).
+Licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a>.</p>
+</div>
+</footer>
+</body>
+</html>

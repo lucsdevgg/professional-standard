@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proof before &quot;done&quot;: check the visible state — Professional Standard</title>
+<meta name="description" content="Done is a claim about the visible state, not about intentions: verify the live site, the real device and the rendered page before announcing.">
+<link rel="canonical" href="https://professional-standard.vercel.app/topics/verification-proof.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Proof before &quot;done&quot;: check the visible state — Professional Standard">
+<meta property="og:description" content="Done is a claim about the visible state, not about intentions: verify the live site, the real device and the rendered page before announcing.">
+<meta property="og:url" content="https://professional-standard.vercel.app/topics/verification-proof.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23f5c518'/%3E%3Cpath d='M10 44h44M14 44V30M24 44V36M34 44V26M44 44V36M52 44V30' stroke='%23141414' stroke-width='5' stroke-linecap='square'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+/* Apply the theme saved on the home page before first paint. */
+(function(){try{var t=localStorage.getItem('ps-theme');
+if(t)document.documentElement.dataset.theme=t;}catch(e){}})();
+</script>
+</head>
+<body>
+<header class="topbar">
+<div class="wrap topbar-in">
+<a class="brand" href="../index.html" aria-label="Professional Standard — home">
+<span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+<span class="brand-text">Professional<strong>Standard</strong></span>
+</a>
+<nav class="nav" aria-label="Main">
+<a href="../index.html">Home</a>
+<a href="https://github.com/lucsdevgg/professional-standard">GitHub</a>
+</nav>
+</div>
+<div class="ruler" aria-hidden="true"></div>
+</header>
+<main class="wrap prose">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../index.html">&larr; All topics</a>
+</nav>
+<article>
+<h1 id="proof-before-done-check-the-visible-state">Proof before &quot;done&quot;: check the visible state</h1>
+<h2 id="why">Why</h2>
+<p>&quot;Done&quot; is a claim about the world, not about your intentions. Code that was edited, a push that succeeded, a deploy that started — none of those is the thing the owner will open. The gap is a recurring failure mode: a new version with the old visual and README still showing, buttons overflowing a screen that had just been &quot;optimized&quot;, a screenshot not swapped, a release with no installer, a message room reported as &quot;no news&quot; from an empty read with the wrong code. In each case the work underneath may be partly real; the declaration ran ahead of the visible state.</p>
+<p>So the rule is simple and strict: verify in the state the user will actually see — the live site, the real device, the rendered page, the end of the message room — before declaring anything ready. And when the check finds a mistake, admit it fast and fix it in the open. A quick, plain correction keeps trust; a defended overclaim spends it.</p>
+<h2 id="how">How</h2>
+<ol><li><strong>Define the proof before the work.</strong> For each claim, name the command or inspection that would prove it. &quot;Tests pass&quot; needs the test command run now, output and exit code read. &quot;Published&quot; needs the live URL fetched with the new version marker visible. &quot;Looks right&quot; needs the page rendered at real viewport sizes and interacted with, console checked — a screenshot alone, or reading static HTML, does not count.</li><li><strong>Run it fresh, in full, and read the output — then claim, in that order.</strong> An old run, a subagent&#x27;s report, and &quot;should work&quot; are not evidence. If evidence cannot be produced, the honest claim is &quot;unverified because …&quot;, never a silent upgrade.</li><li><strong>Check the whole set, not the happy path.</strong> Every page of the PDF rendered and looked at, every item in the list, every device size and proportion. Responsive means pretty and optimized at each size with everything inside the visible area — not merely &quot;it fits somewhere&quot;. Verify on a real device where possible; believe the real-device report over emulation, and validate perception there before declaring ready.</li><li><strong>Walk one real cycle.</strong> For anything whose value is a repeating loop (poller, watcher, sync, scheduler), unit tests and fixtures prove the code matches your mental model. One complete real cycle — started the way the owner starts it, fed the real data source, one full period, user-visible result observed — proves the model matches reality.</li><li><strong>Read to the end.</strong> A message room, a log, a thread: confirm the last message, its author, and its time before summarizing or declaring absence. Entering the room is not having read it. An empty result from a wrong code or wrong path is a failed read, not &quot;no news&quot;.</li><li><strong>Report with the limits attached.</strong> What was checked, what the evidence shows, what was not checked, and which decision belongs to the owner. Detailed reports without being asked; never a one-line &quot;I saw it&quot;.</li></ol>
+<h2 id="worked-examples">Worked examples</h2>
+<p><strong>A video edit that verification refused to approve.</strong> An automated editor delivers a Short with a proof package, and review hears one phrase cut short. A deep check of the actual video finds more: places where spoken words were removed instead of the captions being fixed, a three-word caption card (the standard is 1–2), a closing call to action reframed without an instruction to do so, inconsistent sync proof, duplicate proof images. Verdict: not approved — while explicitly keeping what was right (hook, audio, rhythm, framing) closed and not reopened. A punctual correction order follows, with the rule restated: caption-text corrections go in the caption; cutting spoken words only with the owner&#x27;s explicit order. Note what makes this work: the proof package is checked against the real MP4 and a listener&#x27;s ears, not accepted at face value — a tool can measure the file but cannot hear it, so caption-text errors escape it and the reviewer must catch them.</p>
+<p><strong>The room that was not empty.</strong> A coordination room can be reported as having no news when the read uses a wrong identifier — for example a hyphenated code in an API path that expects the unhyphenated storage code, which returns empty. The rule that follows: confirm last message, author, and time before reporting, and never declare &quot;no news&quot; from an empty or wrong-code read. The same discipline supports the opposite statement: only a confirmed last message, author, and time make &quot;no reply yet&quot; a verified statement rather than a guess.</p>
+<p><strong>A deploy that had not deployed.</strong> A launch checklist closes with a relay service&#x27;s <code>robots.txt</code> reported live — but the deploy failed because the app lives in a subdirectory and the platform looked at the repository root, so <code>robots.txt</code> returns 404 while the old home page stays 200. The correction is admitted, the redeploy pointed at the right folder, and both URLs verified live. &quot;Push succeeded&quot; and &quot;deploy started&quot; would both have hidden this; fetching the live file exposes it.</p>
+<p><strong>Claims that stay labelled.</strong> An evaluation result can be &quot;still unproven in controlled tests, not shown bad&quot;: for example, a difficult round paused at 87 judged pairs with lift +0.035, below a 0.05 threshold — a positive signal reported as exactly that, with no final report until the round completes. A self-reported model identity is a claim, not proof. Host support is DEMO until a reproducible test is recorded. The vocabulary matters: attempted vs completed, candidate vs proven, published vs owner-tested.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Declaring from the workshop instead of the storefront:</strong> code changed, therefore fixed; pushed, therefore live; built, therefore installed.</li><li><strong>Screenshot as proof of behaviour</strong>, or one viewport as proof of responsive. Check the set: sizes, proportions, states, the whole list.</li><li><strong>Accepting a proof package without checking it against the artifact</strong> (duplicate images, sync numbers contradicting the measurement, gates counting entries instead of words).</li><li><strong>&quot;No news&quot; from an empty read</strong> — wrong code, wrong path, wrong account, top of the thread instead of the end. Confirm entity, account, and last item before declaring absence.</li><li><strong>Hiding the remainder.</strong> Announcing ready repeatedly while items are still wrong — as can happen with teaching content that needs iteration — teaches the owner to distrust the next announcement. Name what is missing in the same breath as what is done.</li><li><strong>Defending instead of correcting.</strong> Admit the error the moment it is found, fix it, re-verify the visible state, then announce again.</li></ul>
+</article>
+<aside class="agent-door">
+<h2>For AI agents</h2>
+<p>The same standard as executable rules, checklists and proof criteria:
+<a href="https://github.com/lucsdevgg/professional-standard/blob/main/ai/verification-proof.md">ai/verification-proof.md</a> in the repository.
+Source of this page: <a href="https://github.com/lucsdevgg/professional-standard/blob/main/human/verification-proof.md">human/verification-proof.md</a>.</p>
+</aside>
+<nav class="topic-nav" aria-label="Topics">
+<a rel="prev" href="writing-anti-generic.html">&larr; Writing anti-generic</a>
+<a href="../index.html">All topics</a>
+<a rel="next" href="project-hygiene.html">Project hygiene &rarr;</a>
+</nav>
+</main>
+<footer class="footer">
+<div class="ruler" aria-hidden="true"></div>
+<div class="wrap footer-in">
+<a class="brand brand-small" href="../index.html" aria-label="Professional Standard — home">
+<span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+<span class="brand-text">Professional<strong>Standard</strong></span>
+</a>
+<nav class="footer-nav" aria-label="Footer">
+<a href="../index.html">Home</a>
+<a href="../privacy.html">Privacy</a>
+<a href="https://github.com/lucsdevgg/professional-standard">GitHub</a>
+</nav>
+<p class="footer-note">A living guide by Lucas Gabriel
+(<a href="https://github.com/lucsdevgg">lucsdevgg</a>).
+Licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a>.</p>
+</div>
+</footer>
+</body>
+</html>

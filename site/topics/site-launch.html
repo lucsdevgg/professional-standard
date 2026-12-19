@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site launch: the invisible foundation — Professional Standard</title>
+<meta name="description" content="The invisible launch foundation: truthful llms.txt, robots.txt, sitemap.xml and page meta, legacy redirects, and done-means-verified-live.">
+<link rel="canonical" href="https://professional-standard.vercel.app/topics/site-launch.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Site launch: the invisible foundation — Professional Standard">
+<meta property="og:description" content="The invisible launch foundation: truthful llms.txt, robots.txt, sitemap.xml and page meta, legacy redirects, and done-means-verified-live.">
+<meta property="og:url" content="https://professional-standard.vercel.app/topics/site-launch.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23f5c518'/%3E%3Cpath d='M10 44h44M14 44V30M24 44V36M34 44V26M44 44V36M52 44V30' stroke='%23141414' stroke-width='5' stroke-linecap='square'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+/* Apply the theme saved on the home page before first paint. */
+(function(){try{var t=localStorage.getItem('ps-theme');
+if(t)document.documentElement.dataset.theme=t;}catch(e){}})();
+</script>
+</head>
+<body>
+<header class="topbar">
+<div class="wrap topbar-in">
+<a class="brand" href="../index.html" aria-label="Professional Standard — home">
+<span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+<span class="brand-text">Professional<strong>Standard</strong></span>
+</a>
+<nav class="nav" aria-label="Main">
+<a href="../index.html">Home</a>
+<a href="https://github.com/lucsdevgg/professional-standard">GitHub</a>
+</nav>
+</div>
+<div class="ruler" aria-hidden="true"></div>
+</header>
+<main class="wrap prose">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../index.html">&larr; All topics</a>
+</nav>
+<article>
+<h1 id="site-launch-the-invisible-foundation">Site launch: the invisible foundation</h1>
+<p>A site can be beautiful and still be invisible. Search engines guess what it is, AI assistants cite it wrong, and a shared link shows a blank title. The launch foundation fixes that with four small, truthful files and honest page metadata. It is invisible when it works. Its absence is what people notice.</p>
+<p>Rule of thumb: <strong>check everything, add only what the site&#x27;s real behaviour requires.</strong> A checklist is not a licence to add trackers, banners, or pages the site does not need.</p>
+<h2 id="the-four-files">The four files</h2>
+<h3 id="robots-txt-directions-for-crawlers"><code>robots.txt</code> — directions for crawlers</h3>
+<p>It lives at the site root, allows the pages that should be indexed, and points to the sitemap. It is a request to crawlers, not access control: never use it to &quot;hide&quot; a sensitive page.</p>
+<p>A public documentation site can say it plainly:</p>
+<pre><code># This site is public and meant to be read by agents and humans alike.
+User-agent: *
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml</code></pre>
+<h3 id="sitemap-xml-the-canonical-list"><code>sitemap.xml</code> — the canonical list</h3>
+<p>The sitemap lists the canonical public URLs — one address per page. No dead URLs, no duplicates, no private pages. Regenerate or update it whenever pages are added, moved, or removed; a sitemap pointing at yesterday&#x27;s site teaches search engines the wrong map.</p>
+<h3 id="llms-txt-the-summary-ai-assistants-read"><code>llms.txt</code> — the summary AI assistants read</h3>
+<p>A short plain-text/Markdown summary at the root: what the site is, who it is for, and links to its key pages, so AI assistants and agents can understand and cite it correctly. Keep it factual and in sync with the real site. It is a summary, not marketing copy, and it must never promise features that do not exist.</p>
+<p>A well-formed <code>llms.txt</code> opens with what the site is, its version, and where to start — then links its key sections, each with a one-line honest description. An agent landing cold can orient itself from that file alone.</p>
+<h3 id="title-and-meta-description-the-face-in-search-and-shares">Title and meta description — the face in search and shares</h3>
+<p>Every page gets a unique, descriptive <code>&lt;title&gt;</code> in the page&#x27;s own language, without keyword stuffing, and a meta description of one or two honest sentences a person can judge from a search result. If a page cannot be described honestly in two sentences, the page itself is probably unclear.</p>
+<p>Write these like a person, not a template. The anti-generic rule applies here too: if the sentence could move to another project unchanged, rewrite it until it could not. &quot;The best platform for your needs&quot; describes nothing. &quot;Documentation privacy: no account, no server, no telemetry&quot; describes exactly one page in the world.</p>
+<h2 id="legacy-addresses-redirect-they-do-not-compete">Legacy addresses redirect; they do not compete</h2>
+<p>When a project moves or gets renamed, the old address should send people to the official one — not sit there competing with it in search results.</p>
+<p>Worked example: two legacy sites for the same editor redirect (308) to the official address, with no SEO work on the legacies and no redirect loop. One canonical home, every old link still landing somewhere true.</p>
+<p>The same logic applies to domains: a platform subdomain such as <code>*.vercel.app</code> is fine to launch on. A custom domain is a deliberate owner decision, not an automatic step — and when it happens, the old address redirects to the new one so existing links keep working. HTTPS works everywhere; the <code>www</code>/non-<code>www</code> choice is made once and the other variant redirects to it.</p>
+<h2 id="speed-is-part-of-launch-not-an-afterthought">Speed is part of launch, not an afterthought</h2>
+<ul><li>Pages load fast on a mid-range phone on a real mobile connection, not just on the developer&#x27;s machine. Test with throttling.</li><li>Images are sized for how they are displayed and compressed; fonts are subset, system, or self-hosted where that keeps the build and the load honest. Self-hosting fonts, for example, removes a build-time dependency on an external fetch.</li><li>No layout jumps while loading: reserve space for images, embeds, and late-loading blocks so content does not move under the reader&#x27;s finger.</li><li>Check speed again after every launch, not only before the first one. Regressions creep in one &quot;small&quot; addition at a time.</li></ul>
+<h2 id="search-console-yes-analytics-only-by-decision">Search Console yes, analytics only by decision</h2>
+<p>Search Console (or the equivalent webmaster tool) is low-risk and usually worth connecting: it shows how search engines see the site and flags indexing problems. It observes search engines, not visitors.</p>
+<p>Analytics is the owner&#x27;s decision, never a default. Adding it means collecting visitor data, which then requires a privacy notice that says so, possibly a cookie notice, and a real reason to look at the numbers. A site that collects nothing should not add analytics just because a checklist mentions it. If the owner later chooses analytics, update the privacy page <em>before</em> switching it on.</p>
+<h2 id="sound-belongs-to-the-showcase-not-the-tool">Sound belongs to the showcase, not the tool</h2>
+<p>Sounds live on landing pages and initial screens — the showcase — never inside the app itself, and never on a button that overlaps the app&#x27;s own controls. An editor intro can have a skip and a sound toggle on entry; the editor inside stays quiet so the person can work.</p>
+<h2 id="done-means-verified-live">Done means verified live</h2>
+<p>A launch item is done only when the file answers at the live address and describes the live site. Not when it exists in the repo. Not when the deploy says &quot;success&quot;.</p>
+<p>Worked example: a relay service&#x27;s <code>robots.txt</code> fails to deploy because the app lives in a subdirectory while the platform looks at the repository root. The file exists; the live site does not serve it. It is only done after redeploying and verifying the live URL returns 200.</p>
+<p>Before announcing:</p>
+<ol><li>Open the live site — not the preview — on a phone and a desktop.</li><li>Click every main link; check external links go where they claim to go.</li><li>Fetch <code>robots.txt</code>, <code>sitemap.xml</code>, and <code>llms.txt</code> at the live address.</li><li>Read the title and description as they would appear in a search result or a shared link.</li></ol>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Copy-pasting another project&#x27;s files.</strong> A <code>llms.txt</code> or meta description that describes a different product is worse than none: it teaches machines a lie with confidence.</li><li><strong>Promising features in <code>llms.txt</code> that do not exist yet.</strong> Summaries must describe the site that is live today.</li><li><strong>Leaving legacy sites competing.</strong> Two addresses claiming to be the product split search results and confuse people. Redirect the old one.</li><li><strong>Declaring done from the repo.</strong> The repo is the house of the code; the live site is the showcase. Verify the showcase.</li><li><strong>Adding analytics because a checklist said so.</strong> Collecting data is a decision with legal consequences, not a launch ritual.</li></ul>
+</article>
+<aside class="agent-door">
+<h2>For AI agents</h2>
+<p>The same standard as executable rules, checklists and proof criteria:
+<a href="https://github.com/lucsdevgg/professional-standard/blob/main/ai/site-launch.md">ai/site-launch.md</a> in the repository.
+Source of this page: <a href="https://github.com/lucsdevgg/professional-standard/blob/main/human/site-launch.md">human/site-launch.md</a>.</p>
+</aside>
+<nav class="topic-nav" aria-label="Topics">
+<span></span>
+<a href="../index.html">All topics</a>
+<a rel="next" href="responsive.html">Responsive &rarr;</a>
+</nav>
+</main>
+<footer class="footer">
+<div class="ruler" aria-hidden="true"></div>
+<div class="wrap footer-in">
+<a class="brand brand-small" href="../index.html" aria-label="Professional Standard — home">
+<span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+<span class="brand-text">Professional<strong>Standard</strong></span>
+</a>
+<nav class="footer-nav" aria-label="Footer">
+<a href="../index.html">Home</a>
+<a href="../privacy.html">Privacy</a>
+<a href="https://github.com/lucsdevgg/professional-standard">GitHub</a>
+</nav>
+<p class="footer-note">A living guide by Lucas Gabriel
+(<a href="https://github.com/lucsdevgg">lucsdevgg</a>).
+Licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a>.</p>
+</div>
+</footer>
+</body>
+</html>
