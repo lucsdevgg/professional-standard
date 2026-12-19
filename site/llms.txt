@@ -1,0 +1,46 @@
+# Professional Standard
+
+> A living guide to shipping software that looks, reads, and behaves like a
+> big company made it, without losing the project's essence. Each rule
+> states a method, its rationale, and a proof criterion. This site is the
+> human-readable edition; the repository holds both doors.
+
+## For agents
+
+Start in the repository: [ai/AGENTS.md](https://github.com/lucsdevgg/professional-standard/blob/main/ai/AGENTS.md)
+explains how to apply the standard to a project — inventory first, load
+only the topics that apply, truth over template, proof before done.
+Executable rules per topic:
+
+- [Site launch rules](https://github.com/lucsdevgg/professional-standard/blob/main/ai/site-launch.md)
+- [Responsive rules](https://github.com/lucsdevgg/professional-standard/blob/main/ai/responsive.md)
+- [Language & i18n rules](https://github.com/lucsdevgg/professional-standard/blob/main/ai/language-i18n.md)
+- [Privacy & legal rules](https://github.com/lucsdevgg/professional-standard/blob/main/ai/privacy-legal.md)
+- [Desktop release rules](https://github.com/lucsdevgg/professional-standard/blob/main/ai/desktop-release.md)
+- [Motion rules](https://github.com/lucsdevgg/professional-standard/blob/main/ai/motion.md)
+- [Writing anti-generic rules](https://github.com/lucsdevgg/professional-standard/blob/main/ai/writing-anti-generic.md)
+- [Verification & proof rules](https://github.com/lucsdevgg/professional-standard/blob/main/ai/verification-proof.md)
+- [Project hygiene rules](https://github.com/lucsdevgg/professional-standard/blob/main/ai/project-hygiene.md)
+
+## For people
+
+The same topics explained with examples and common mistakes, on this site:
+
+- [Site launch](topics/site-launch.html): The invisible launch foundation: truthful llms.txt, robots.txt, sitemap.xml and page meta, legacy redirects, and done-means-verified-live.
+- [Responsive](topics/responsive.html): Responsive as composition, not squeezing: every proportion pretty, everything inside the visible area, mobile controls like a pro app.
+- [Language & i18n](topics/language-i18n.html): English first by default, other languages through a first-use menu with the choice saved and changeable later in settings.
+- [Privacy & legal](topics/privacy-legal.html): Legal text proportional to what a project actually does and true in every sentence — no copied forty-page policy on a site that collects nothing.
+- [Desktop release](topics/desktop-release.html): Ship a real installer a non-developer can double-click, published as a release with assets — never source code as the only download.
+- [Motion](topics/motion.html): Motion graphics that explain something or do not move: function first, proven in real material before shipping.
+- [Writing anti-generic](topics/writing-anti-generic.html): Writing that could only belong to this project: name the generic default, then escape it through the project's own specifics.
+- [Verification & proof](topics/verification-proof.html): Done is a claim about the visible state, not about intentions: verify the live site, the real device and the rendered page before announcing.
+- [Project hygiene](topics/project-hygiene.html): Old projects redirect instead of competing, renames keep the old alive until the new is proven, and nothing vanishes silently.
+
+- [Privacy](privacy.html): no account, no cookies, no analytics, no tracking
+
+## Meta
+
+- Author: Lucas Gabriel (lucsdevgg)
+- Repository: https://github.com/lucsdevgg/professional-standard (human/ teaches people, ai/ instructs agents)
+- License: CC-BY-4.0
+- Canonical domain: to be confirmed at deploy

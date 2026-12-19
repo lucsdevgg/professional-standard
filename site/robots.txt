@@ -1,0 +1,7 @@
+# Professional Standard — public documentation, meant to be read by
+# people and agents alike.
+# NOTE: domain below is a placeholder; confirm it at deploy time.
+User-agent: *
+Allow: /
+
+Sitemap: https://professional-standard.vercel.app/sitemap.xml

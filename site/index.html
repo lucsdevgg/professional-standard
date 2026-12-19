@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Professional Standard — ship software that looks like a big company made it</title>
+<meta name="description" content="A living guide, for people and AI agents, to shipping software that looks, reads, and behaves like a big company made it — without losing the project's essence.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23f5c518'/%3E%3Cpath d='M10 44h44M14 44V30M24 44V36M34 44V26M44 44V36M52 44V30' stroke='%23141414' stroke-width='5' stroke-linecap='square'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+/* Apply saved theme/language before first paint to avoid a flash. */
+(function(){document.documentElement.classList.add('js');try{
+  var t=localStorage.getItem('ps-theme');
+  if(t)document.documentElement.dataset.theme=t;
+  var l=localStorage.getItem('ps-lang');
+  if(l)document.documentElement.lang=(l==='pt'?'pt-BR':'en');
+}catch(e){}})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="./" aria-label="Professional Standard — home">
+      <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="brand-text">Professional<strong>Standard</strong></span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#topics" data-i18n="navTopics">Topics</a>
+      <a href="#doors" data-i18n="navDoors">Two doors</a>
+      <a href="#agents" data-i18n="navAgents">For agents</a>
+      <a href="https://github.com/lucsdevgg/professional-standard">GitHub</a>
+    </nav>
+
+    <div class="controls">
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+      </div>
+      <button type="button" class="theme-btn" id="themeBtn" aria-label="Toggle dark theme" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 13.2A8.5 8.5 0 1 1 10.8 4 6.8 6.8 0 0 0 20 13.2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="ruler" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+  <!-- ============ HERO ============ -->
+  <section class="hero wrap">
+    <p class="eyebrow reveal"><span data-i18n="eyebrow">A living guide · for people and AI agents</span></p>
+    <h1 class="reveal" data-i18n-html="h1">Looks like a big company made it. <em>Still unmistakably yours.</em></h1>
+    <p class="lede reveal" data-i18n="lede">Each rule in this guide addresses a concrete, observable failure: a button rendered over a logo, a privacy page copied from an unrelated product, a legacy site competing with the official one in search, a “done” announced before the live site proved it. The guide states the method, the reason behind it, and the evidence that shows it was applied.</p>
+    <div class="hero-cta reveal">
+      <a class="btn btn-solid" href="#topics" data-i18n="ctaTopics">Read the nine topics</a>
+      <a class="btn btn-ghost" href="#agents" data-i18n="ctaAgent">Point an agent at it</a>
+    </div>
+    <ul class="failures reveal" aria-label="Failure modes this guide prevents">
+      <li data-i18n="fail1">A language selector on top of the logo</li>
+      <li data-i18n="fail2">A forty-page privacy policy on a site that collects nothing</li>
+      <li data-i18n="fail3">Source code offered where an installer should be</li>
+      <li data-i18n="fail4">“Optimized” declared after checking one screen size</li>
+    </ul>
+  </section>
+
+  <!-- ============ TWO DOORS ============ -->
+  <section class="section wrap" id="doors">
+    <div class="section-head reveal">
+      <p class="kicker">01</p>
+      <h2 data-i18n="doorsTitle">Two doors, same house</h2>
+    </div>
+    <div class="doors">
+      <article class="door reveal">
+        <p class="door-tag" data-i18n="doorHumanTag">For people</p>
+        <h3 data-i18n="doorHumanTitle">The why and the how</h3>
+        <p data-i18n="doorHumanBody">The human guide teaches the reasoning behind each rule, with worked examples and the common mistakes that produce the failure in the first place. Read it to judge a project — yours or someone else's — against the standard.</p>
+        <a class="door-link" href="#topics"><span data-i18n="doorHumanLink">Browse the topics</span> <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="door door-agent reveal">
+        <p class="door-tag" data-i18n="doorAgentTag">For AI agents</p>
+        <h3 data-i18n="doorAgentTitle">The same standard, executable</h3>
+        <p data-i18n="doorAgentBody">The agent door is the identical standard written as rules, checklists, and proof criteria. Point your agent at the entry file and it can inventory a project, load only the topics that apply, and apply the standard itself.</p>
+        <a class="door-link" href="#agents"><span data-i18n="doorAgentLink">Copy the agent prompt</span> <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ TOPICS ============ -->
+  <section class="section wrap" id="topics">
+    <div class="section-head reveal">
+      <p class="kicker">02</p>
+      <h2 data-i18n="topicsTitle">The nine topics</h2>
+      <p class="section-sub" data-i18n="topicsSub">Load only the topics that apply. A desktop app does not need sitemap rules; a static site does not need installer rules.</p>
+    </div>
+    <ol class="grid">
+      <li class="card reveal"><a href="topics/site-launch.html">
+        <span class="card-num">01</span>
+        <h3 data-i18n="t1t">Site launch</h3>
+        <p data-i18n="t1b">llms.txt, robots.txt, sitemap, title and meta — the invisible foundation, truthful and verified live.</p>
+        <span class="card-go" aria-hidden="true">→</span></a></li>
+      <li class="card reveal"><a href="topics/responsive.html">
+        <span class="card-num">02</span>
+        <h3 data-i18n="t2t">Responsive, actually beautiful</h3>
+        <p data-i18n="t2b">Composed at every proportion, not merely fitting. Everything inside the visible area, checked size by size.</p>
+        <span class="card-go" aria-hidden="true">→</span></a></li>
+      <li class="card reveal"><a href="topics/language-i18n.html">
+        <span class="card-num">03</span>
+        <h3 data-i18n="t3t">Language &amp; i18n</h3>
+        <p data-i18n="t3b">English first by default, a professional first-use language menu, and the choice saved and respected.</p>
+        <span class="card-go" aria-hidden="true">→</span></a></li>
+      <li class="card reveal"><a href="topics/privacy-legal.html">
+        <span class="card-num">04</span>
+        <h3 data-i18n="t4t">Privacy &amp; legal</h3>
+        <p data-i18n="t4b">Proportional and true to the code. A site that collects nothing says exactly that — no copied contract.</p>
+        <span class="card-go" aria-hidden="true">→</span></a></li>
+      <li class="card reveal"><a href="topics/desktop-release.html">
+        <span class="card-num">05</span>
+        <h3 data-i18n="t5t">Desktop release</h3>
+        <p data-i18n="t5b">A real installer a non-developer can double-click. Source code alone is a homework assignment.</p>
+        <span class="card-go" aria-hidden="true">→</span></a></li>
+      <li class="card reveal"><a href="topics/motion.html">
+        <span class="card-num">06</span>
+        <h3 data-i18n="t6t">Motion with a function</h3>
+        <p data-i18n="t6b">Motion explains something or it does not move — proven visually before it ships, calm under reduced motion.</p>
+        <span class="card-go" aria-hidden="true">→</span></a></li>
+      <li class="card reveal"><a href="topics/writing-anti-generic.html">
+        <span class="card-num">07</span>
+        <h3 data-i18n="t7t">Writing that is not generic</h3>
+        <p data-i18n="t7b">Name the default, then escape through the specifics of this project. If a sentence fits any product, rewrite it.</p>
+        <span class="card-go" aria-hidden="true">→</span></a></li>
+      <li class="card reveal"><a href="topics/verification-proof.html">
+        <span class="card-num">08</span>
+        <h3 data-i18n="t8t">Verification &amp; proof</h3>
+        <p data-i18n="t8b">“Done” is a claim about the world. It is done when the visible state proves it, not when the deploy says success.</p>
+        <span class="card-go" aria-hidden="true">→</span></a></li>
+      <li class="card reveal"><a href="topics/project-hygiene.html">
+        <span class="card-num">09</span>
+        <h3 data-i18n="t9t">Project hygiene</h3>
+        <p data-i18n="t9b">Legacy addresses redirect instead of competing. Nothing is deleted silently or before its replacement is proven.</p>
+        <span class="card-go" aria-hidden="true">→</span></a></li>
+    </ol>
+  </section>
+
+  <!-- ============ AGENT BLOCK ============ -->
+  <section class="section wrap" id="agents">
+    <div class="section-head reveal">
+      <p class="kicker">03</p>
+      <h2 data-i18n="agentTitle">Hand it to your agent</h2>
+      <p class="section-sub" data-i18n="agentSub">Paste this into any coding agent. It starts from llms.txt, follows the agent entry file, inventories before fixing, and proves each fix before calling it done.</p>
+    </div>
+    <div class="copyblock reveal">
+      <div class="copyblock-head">
+        <span class="copyblock-name">agent-prompt.txt</span>
+        <button type="button" class="copy-btn" id="copyBtn">
+          <span data-i18n="copy">Copy</span>
+        </button>
+      </div>
+      <pre id="agentPrompt" tabindex="0">Apply the Professional Standard to this project.
+
+Start with llms.txt:
+https://raw.githubusercontent.com/lucsdevgg/professional-standard/main/llms.txt
+
+Then follow the agent entry point, ai/AGENTS.md:
+https://raw.githubusercontent.com/lucsdevgg/professional-standard/main/ai/AGENTS.md
+
+Inventory first, load only the topics that apply, keep every public text
+truthful to what this project actually does, and prove each fix in the
+visible state before declaring it done.</pre>
+      <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
+    </div>
+    <p class="agent-alt reveal">
+      <span data-i18n="agentAlt">Prefer to read the source first?</span>
+      <a href="https://github.com/lucsdevgg/professional-standard">github.com/lucsdevgg/professional-standard</a>
+      · <a href="llms.txt">llms.txt</a>
+    </p>
+  </section>
+
+  <!-- ============ CORE IDEA ============ -->
+  <section class="section wrap">
+    <div class="core reveal">
+      <p class="kicker">04</p>
+      <h2 data-i18n="coreTitle">Professional is not sterile</h2>
+      <p data-i18n="coreBody">A professional project keeps its identity — its logo, its animation, its voice — and adds the invisible foundation underneath: discoverability, honest legal text, every screen size respected, proof before promises. The foundation is invisible when it works. Its absence is what people notice.</p>
+      <p data-i18n="coreBody2">This guide is alive. A new method joins it — in both doors — once it can be stated as a rule with a concrete example and a proof criterion.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="ruler" aria-hidden="true"></div>
+  <div class="wrap footer-in">
+    <a class="brand brand-small" href="./" aria-label="Professional Standard — home">
+      <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="brand-text">Professional<strong>Standard</strong></span>
+    </a>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#topics" data-i18n="navTopics">Topics</a>
+      <a href="#agents" data-i18n="navAgents">For agents</a>
+      <a href="privacy.html" data-i18n="privacy">Privacy</a>
+      <a href="https://github.com/lucsdevgg/professional-standard">GitHub</a>
+    </nav>
+    <p class="footer-note">
+      <span data-i18n="footerBy">By Lucas Gabriel</span>
+      (<a href="https://github.com/lucsdevgg">lucsdevgg</a>) ·
+      <span data-i18n="footerLicense">CC-BY-4.0 — use it, adapt it, credit it.</span>
+    </p>
+  </div>
+</footer>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
