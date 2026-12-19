@@ -1,8 +1,9 @@
 # Atlas entry proposal — professional-standard
 
 Prepared, not published. This folder proposes how the guide enters Atlas
-(https://atlas-lg.vercel.app) once the guide repo is public. The N Agent
-reviews and publishes; nothing here has been merged into Atlas.
+(https://atlas-lg.vercel.app) once the guide repo is public. The
+maintainer reviews and publishes; nothing here has been merged into
+Atlas.
 
 ## Proposal
 
@@ -26,6 +27,6 @@ pack. Same pattern as formations pointing to credited skills.
 
 ## Owner decisions before publishing
 
-- Repo name confirmed: `professional-standard` (Lucas, 2026-12-19).
+- Repo name: `professional-standard`.
 - Whether the Atlas catalog calls it protocol or formation.
 - Release timing alongside the next Atlas version.

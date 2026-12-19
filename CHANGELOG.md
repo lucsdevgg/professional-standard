@@ -10,6 +10,5 @@
   hygiene.
 - README (English) and README.pt-BR.md, llms.txt agent entry,
   CONTRIBUTING for the living-guide workflow, CC-BY-4.0 license.
-- Distilled from the launch operation across Lucas's live projects
-  (2026-12-18) and the Atlas protocols (site-launch, anti-algorithm,
-  motion-cinema).
+- Scope: site launch, responsive design, language, privacy, desktop
+  release, motion, writing, verification, and project hygiene methods.

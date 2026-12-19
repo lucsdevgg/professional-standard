@@ -14,15 +14,14 @@ desktop layout is a failure even with zero overflow.
 - Nothing essential outside the viewport, under another element, or behind
   undiscoverable horizontal scroll.
 - No control over the app logo. No sound button overlapping app controls.
-  (Both are recorded real failures.)
-- No duplicate primary actions (recorded failure: giant duplicate bottom
-  Export in GalaxyCut mobile). One clear place per primary action.
+  (Both are hard gates; check them explicitly at every proportion.)
+- No duplicate primary actions (e.g. a giant duplicate bottom Export
+  button on mobile). One clear place per primary action.
 - Touch-first on mobile: no hover-only menus/actions; targets reachable by
   thumb; gestures designed, not inherited from desktop.
-- Drawers/panels: open fully, scroll internally, drag down to close
-  (GalaxyCut reference behaviour).
+- Drawers/panels: open fully, scroll internally, drag down to close.
 - Toolbars that cannot fit must scroll with visible affordance on both
-  sides (arrows), never silently clip (GalaxyCut tablet reference).
+  sides (arrows), never silently clip.
 - Sound: landing/intro/showcase only. Never inside the app. Intro pattern:
   real entry click, visible skip, sound toggle.
 
@@ -44,12 +43,12 @@ long content, keyboard open where relevant.
 - Honour `prefers-reduced-motion: reduce`: meaning stays, movement goes.
   Replace travel/bounce/morph with instant change or short opacity fade.
   Never hide information behind an animation that no longer plays.
-- Never loosen the policy because one device looks static. Recorded case:
-  owner's phone requests reduced motion; sites look static there and that
-  is accepted while other devices animate.
+- Never loosen the policy because one device looks static. A device
+  requesting reduced motion will look static by design; that is accepted
+  while other devices animate.
 - Verify both states: animated where allowed, complete where reduced.
 - Micro-transitions must explain something (what changed, origin, success).
-  Nameable examples from the Atlas launch protocol: Stretching Toggle,
+  Nameable examples: Stretching Toggle,
   Hold to Confirm, Sliding Navbar, Loading Skeleton, Button That Becomes
   Progress, Menu Born from Its Button. Decoration without function: cut.
 

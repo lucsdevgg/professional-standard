@@ -1,7 +1,6 @@
 # Privacy & legal — agent rules
 
-Executable version of `human/privacy-legal.md`. Source protocol:
-Atlas `agent-pack/protocols/site-launch.md`, section 2. Practical checklist,
+Executable version of `human/privacy-legal.md`. Practical checklist,
 not legal advice.
 
 ## Prime rule
@@ -33,8 +32,9 @@ unverified inventory.
 - [ ] Short, honest page matching real behaviour: what is collected, why,
       what is NOT collected. Collects nothing → say exactly that.
 - [ ] External links / third-party services disclosed as leaving the site
-      under third-party rules (reference: Atlas privacy page — no account,
-      no own server, no telemetry/analytics, external-links caveat).
+      under third-party rules (e.g. a no-account, no-own-server,
+      no-telemetry site says exactly that, plus the external-links
+      caveat).
 - [ ] Updated BEFORE any behaviour change goes live (analytics, new API,
       accounts). Text first, feature second — never the reverse.
 
@@ -46,9 +46,9 @@ uploaded content, removal of accounts/content. Read-only static site with
 none of these: no terms. Do not add terms for appearance.
 
 Third-party integrations must be disclosed as they actually work
-(reference pattern: GalaxyCut Pixabay is opt-in, fair per-user limit,
-queue, own-key tutorial; keys live in server env, never in chat or code —
-disclose the mechanism that exists, invent none).
+(pattern: a stock-media integration that is opt-in, with a fair per-user
+limit, a queue, and an own-key tutorial; keys live in server env, never
+in chat or code — disclose the mechanism that exists, invent none).
 
 ### Cookie notice — conditional
 
@@ -73,9 +73,9 @@ law requires, real consent choice ship WITH it.
   sector rules for health/finance/children). Real-risk doubt → recommend a
   local professional; do not copy another site's pages as a substitute.
 - Generated/unvalidated teaching content is labelled as such, never
-  presented as authoritative (reference: Lia signs "collected", awaiting
-  deaf/interpreter validation; generated hand images labelled in
-  validation).
+  presented as authoritative (e.g. collected-but-unvalidated items marked
+  "in validation", generated images labelled as generated, expert
+  validation stated as pending until it happens).
 
 ## Owner-decision gates — stop and ask
 

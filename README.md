@@ -3,17 +3,16 @@
 A living guide to shipping software that looks, reads, and behaves like a big
 company made it — without losing the essence of the project.
 
-This is not theory. Every rule here was earned shipping real projects:
-[Atlas](https://atlas-lg.vercel.app), GalaxyCut, GalaxyEdition, Lia, and
-dozens of smaller sites. When a rule exists, it is because breaking it hurt
-once: a button over a logo, a privacy page that lied by copy-paste, a legacy
-site competing with the official one in search, a "done" announced before the
-live site proved it.
+Each rule addresses a concrete, observable failure mode: a button over a
+logo, a privacy page copied from an unrelated product, a legacy site
+competing with the official one in search, or a "done" announcement made
+before the live site proved it. The guide states the method, the reason
+behind it, and the evidence that shows it was applied.
 
 ## Two doors, same house
 
 - **For people** — [`human/`](human/) teaches the *why* and the *how*, with
-  real examples and common mistakes.
+  worked examples and common mistakes.
 - **For AI agents** — [`ai/`](ai/) is the same standard as executable rules,
   checklists, and proof criteria. Point your agent at
   [`ai/AGENTS.md`](ai/AGENTS.md) and it can apply the standard itself.
@@ -44,8 +43,9 @@ what people notice.
 
 ## A living guide
 
-This guide grows. When a new lesson is earned in a real project, it lands
-here as a new section or a new topic, in both doors. See
+This guide grows. A new method is added as a new section or a new topic,
+in both doors, once it can be stated as a rule with a concrete example and
+a proof criterion. See
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License

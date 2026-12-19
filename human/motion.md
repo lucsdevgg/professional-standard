@@ -3,18 +3,18 @@
 ## Why
 
 In a Short, motion is a language for explaining, not a pack of effects.
-The mother rule from Lucas's Atlas motion-cinema protocol: if removing
-the motion does not hurt comprehension or the transition between ideas,
-it was decoration — cut it. Professional, "cinema" motion is legible
-intention plus continuity plus restraint. The AI look ("cara de IA") is
+The governing rule: if removing the motion does not hurt comprehension or
+the transition between ideas, it was decoration — cut it. Professional,
+"cinema" motion is legible intention plus continuity plus restraint. The
+generic AI look is
 everything moving and nothing explaining: glow, particles and blobs on
 every element, bounce and whoosh on every word, transitions with no
 relation to the idea before or after, a beautiful chart with an invented
 number, decorative text duplicating the caption while covering the face.
 
-Writing about motion does not teach motion. Lucas's standard, set
-2026-12-17, is that whoever works in this area shows it with their own
-eyes: storyboard, contact sheet, or proof MP4, looked at frame by frame.
+Writing about motion does not teach motion. Whoever works in this area
+shows it visually: storyboard, contact sheet, or proof MP4, looked at
+frame by frame.
 A paragraph claiming "professional" proves nothing; a rendered beat you
 can pause and judge does.
 
@@ -25,9 +25,9 @@ can pause and judge does.
    or transition an idea. No nameable function, no motion. The same rule
    covers small UI transitions: a menu that grows out of its button
    explains where it came from; a button that becomes its own progress
-   bar explains that the action is running. (Atlas's site-launch protocol
-   catalogues ten such nameable micro-transitions, each with a
-   reduced-motion rule: meaning stays, movement goes.)
+   bar explains that the action is running. Small UI transitions follow
+   the same test, each with a reduced-motion rule: meaning stays, movement
+   goes.
 2. **One visual idea at a time.** The rest of the frame is still. A
    closed system — small palette, one typeface, same line weight, easing
    and rhythm through the whole video — reads as a designed language;
@@ -53,31 +53,29 @@ can pause and judge does.
    approval, stored with its tokens, parameters, approved example, and
    limits. Twenty proven pieces beat fifty transitions.
 
-## Real examples
+## Worked examples
 
-**The highlight sweep proof (2026-12-17).** For Atlas 0.7.6, the motion
-skill (lucsdevgg/motion 1.1.0, Video/Shorts track) shipped a visual
+**The highlight sweep proof.** A motion piece is proven with a visual
 storyboard and a deterministic proof MP4 (1080×1920, 30 fps) of one beat,
 "the number doubles": 0 ms clean text → 140 ms marker at 40% ease-out →
 280 ms at 85% → 420 ms at 100% and fully stopped, held to the end of the
 phrase. Only the marker moves; the text does not float or "breathe". The
 slop version of the same beat — face plus glow plus particles plus zoom,
 bouncing "2×", whoosh with no event, caption covered — is drawn next to
-it in the protocol so the difference is visible, not asserted. Honest
-status at the time: tokens v0.1 derived from public norms, not yet
-approved in a real Short.
+it alongside so the difference is visible, not asserted. Until a piece is
+approved in a real Short, its status is labelled as unproven.
 
-**Motion waits its turn.** In GalaxyEdition, motion graphics were
-deliberately sequenced after the basics were proven: small corrections
-first, then dynamic editing, UI refactoring last. When Short v15 was
-rejected on 2026-12-17, motion was pushed to after the punctual v16
-correction — professional, non-AI-looking, function-anchored, proven
-visually first, not yet in the app. Lucas also wants to test whether
-motion actually improves his videos before adopting it as standard.
-That order is the standard: prove the cut, then earn the motion.
+**Motion waits its turn.** In a desktop video editor, motion graphics are
+deliberately sequenced after the basics are proven: small corrections
+first, then dynamic editing, UI refactoring last. If a cut is rejected in
+review, motion work waits until the correction is approved — professional,
+non-generic, function-anchored, proven visually first, and only then added
+to the app. Whether motion actually improves the videos is tested before
+it is adopted as standard. That order is the standard: prove the cut, then
+add the motion.
 
-**Reference mechanisms, borrowed without identity.** The protocol's
-mechanism table (hook settling in ≤15 frames, Vox-style draw-on
+**Reference mechanisms, borrowed without identity.** A mechanism table
+(hook settling in ≤15 frames, Vox-style draw-on
 annotation, Kurzgesagt stagger, Wendover map flight, LEMMiNO scarcity
 for grave moments) is explicit that parameters are starting points from
 public guides, not measured timelines of those channels, and that the
@@ -105,13 +103,7 @@ mascot, layout, or music that makes it recognizably theirs.
 - **Ignoring reduced motion on the web.** When the visitor asks for
   reduced motion, replace travel/bounce/morph with an instant change or
   short fade; never hide information behind an animation that no longer
-  plays. Lucas's own phone reports `prefers-reduced-motion: reduce`, so
-  his sites look static there — accepted, as long as other devices
-  animate; the policy is not loosened to make his phone move.
+  plays. A device that reports `prefers-reduced-motion: reduce` will show
+  the site as static — that is correct behaviour, as long as other devices
+  animate; the policy is not loosened to force movement on that device.
 
-## Sources
-
-Atlas 0.7.9 clone: `agent-pack/protocols/motion-cinema.md`,
-`agent-pack/protocols/site-launch.md` (micro-transitions). Lucas's
-recorded standards (`MEMORY.md`, `memory/topics/github-projects.md`):
-motion proof 2026-12-17, v15/v16 sequencing, reduced-motion decision.

@@ -49,11 +49,11 @@ A desktop release counts as delivered only with all of:
    screenshot, or log) — a successful build log alone does not count.
 4. The explicit list of what was NOT verified on the owner's real machine.
 
-Reference case: GalaxyEdition v1.7.16 (2026-12-14) — 4 assets, sha512
-verified, installer tested in isolated `HOME`, AppImage ≈111 MB; owner
-download/test and offline end-to-end transcription still pending and
-reported as such. On the 2026-12-17 rename, 36 releases were migrated
-and the update feed switched.
+Worked shape of a proof report: version, asset count, sha512 verified,
+installer tested in an isolated `HOME`, package size stated; owner
+download/test and any feature not yet closed end to end listed as
+pending, reported as such. On a rename, release history is migrated and
+the update feed switched before the old name is retired.
 
 ## Fail examples
 

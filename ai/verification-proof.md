@@ -1,9 +1,8 @@
 # Verification and proof — agent rules
 
 Scope: any claim of done/passing/fixed/published/verified. Human
-companion: `../human/verification-proof.md`. Source: Atlas
-`agent-pack/protocols/verification-and-evals.md` and root `AGENTS.md`
-law 1 (evidence before claims).
+companion: `../human/verification-proof.md`. Governing law: evidence
+before claims.
 
 ## Rules
 
@@ -63,32 +62,34 @@ law 1 (evidence before claims).
 - [ ] Status vocabulary exact: attempted vs completed, candidate vs
       proven, published vs owner-tested, DEMO vs tested
 
-## Proof criteria and reference cases
+## Proof criteria — worked shapes
 
-- **v15 rejection (2026-12-17):** delivered Short + proof package checked
-  against the real MP4 and owner's hearing → 3 speech amputations instead
-  of caption fixes, 3-word card vs 1–2 standard, CTA reframed without
-  order, inconsistent sync proof, duplicate proof images → NOT approved;
-  correct parts (hook/audio/rhythm/framing) kept closed; punctual v16
-  order issued. Rule: caption-text fixes go in the caption; cutting
-  speech only on the owner's explicit order. Executor self-checks by
-  perception but cannot hear the MP4 — reviewer must catch text errors.
-- **Room read:** hyphenated code in REST path returns empty → false
-  "no news". Correct read confirms count, last message, author, time
-  (e.g. 678 messages, last = leader's v16 order 2026-12-17 23:33:42,
-  executor silent = verified, not guessed).
-- **ponte-galaxycut (2026-12-18):** robots.txt reported live; live fetch
-  showed 404 (deploy failed, app in `relay/`, Vercel read repo root).
-  Admitted, redeployed to correct folder, verified robots 200
-  (`Disallow: /`) + relay home 200 the same night.
-- **Honest status labels:** Atlas evaluation lift +0.035 over 87 judged
-  pairs, below 0.05 threshold → "positive signal, unproven, not harm",
-  no PDF until complete. Self-reported model identity = claim, not proof.
+- **Delivered media checked against the artifact itself:** a delivered
+  video plus its proof package is verified against the real file and
+  the owner's hearing/viewing. Caption-text fixes go in the caption;
+  cutting spoken words only on the owner's explicit order. A reviewer
+  who can perceive what the producer cannot (e.g. hearing the audio)
+  must catch errors in that channel. Correct parts stay closed;
+  corrections are punctual, not a reopening of approved work.
+- **Thread/room state:** confirm message count, last message, author,
+  and timestamp at the end of the thread. An empty result from a wrong
+  code/path/account is a failed read, not "no news"; silence is
+  reported as verified only after a correct read.
+- **Live-file claims:** fetch the live URL. If it 404s while the repo
+  contains the file, diagnose the deploy root before rewriting;
+  admit the miss, redeploy correctly, and re-verify live before
+  re-announcing.
+- **Honest status labels:** a measured result below its decision
+  threshold is reported as exactly that (e.g. "positive signal,
+  unproven, not harm"), with the numbers, and no deliverable that
+  implies a settled verdict until the measurement completes.
+  Self-reported identity (of a model, a source, a claim) is a claim,
+  not proof.
 
 ## Fail examples
 
 - "Fixed" where the original failure was never re-run.
 - "Live" where only the push/deploy-start was observed.
-- "Responsive" from one viewport while buttons overflow the owner's phone.
+- "Responsive" from one viewport while buttons overflow on a real phone.
 - "No news" from an empty read; summary from the top of a thread.
 - Announcing ready repeatedly while named items are still wrong.

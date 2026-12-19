@@ -1,7 +1,6 @@
 # Site launch — agent rules
 
-Executable version of `human/site-launch.md`. Source protocol:
-Atlas `agent-pack/protocols/site-launch.md`.
+Executable version of `human/site-launch.md`.
 
 ## Prime rule
 
@@ -44,8 +43,7 @@ decisions always win over originality.
 
 - Legacy/renamed addresses redirect to the canonical one (permanent
   redirect, e.g. 308/301). No SEO work on legacies. Verify: legacy returns
-  the redirect, canonical returns 200, no loop. (Reference case:
-  `galaxycut-ai` and `galaxycut_repo` → `galaxycut.vercel.app`.)
+  the redirect, canonical returns 200, no loop.
 - A platform subdomain (`*.vercel.app`) is a valid launch address. Custom
   domain = owner decision; do not buy or attach one without explicit
   approval. On domain move, redirect the old address.
@@ -74,7 +72,7 @@ decisions always win over originality.
 
 - Sound only on landing/intro/showcase surfaces. Never inside the app,
   never a sound button overlapping app controls. Intros: real entry click,
-  visible skip, sound toggle (reference: GalaxyCut intro).
+  visible skip, sound toggle.
 
 ## Proof criteria — "done" definition
 
@@ -89,9 +87,8 @@ An item is done ONLY with live, visible-state evidence:
 
 Repo presence, a green deploy, or a preview URL are NOT proof. Known
 failure mode: file committed at repo root while the deployed app root is a
-subdirectory (`ponte-galaxycut`: app in `relay/`), so the live site never
-served it. When a live check fails, diagnose the deploy root before
-rewriting the file.
+subdirectory, so the live site never serves it. When a live check fails,
+diagnose the deploy root before rewriting the file.
 
 ## Report format
 

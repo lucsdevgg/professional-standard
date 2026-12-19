@@ -11,11 +11,11 @@ updates, a search engine — to the official project. A trap serves stale
 content, splits the audience, or, worst of all, loops forever.
 
 The other half of hygiene is restraint. Deleting is the one operation
-that cannot be undone by a later, better idea. Lucas's standing rule:
-an old project is not deleted in a rename pass. Rename where possible,
-keep the old alive until the new one is verified, and decide the old
-one's fate only with the owner's OK and the proof beside it. "Faça tudo"
-(do everything) is never a blank cheque for the irreversible.
+that cannot be undone by a later, better idea. The standing rule: an old
+project is not deleted in a rename pass. Rename where possible, keep the
+old alive until the new one is verified, and decide the old one's fate
+only with the owner's OK and the proof beside it. A broad instruction to
+"do everything" is never a blank cheque for the irreversible.
 
 ## How
 
@@ -53,54 +53,46 @@ one's fate only with the owner's OK and the proof beside it. "Faça tudo"
    not dirt. Historical documents stay labelled as archives; credits and
    licenses travel with adapted work.
 
-## Real examples
+## Worked examples
 
-**Legacy redirects, host-conditioned (2026-12-18).** During the launch
-package across all live projects, the legacies `galaxycut-ai` and
-`galaxycut_repo` were made to redirect to the official GalaxyCut,
-preserving path and query, and verified live with no loop. The catch was
-`galaxycut_repo`: it shares the official repository (`lucsdevgg/galaxycut`),
-so an unconditional redirect would have broken the official site itself.
-The redirect is therefore conditioned on the host — it fires only on the
-legacy hostname.
+**Legacy redirects, host-conditioned.** Two legacy deployments of a media
+editor are made to redirect to the official site, preserving path and
+query, and verified live with no loop. The catch: one legacy deployment is
+built from the same repository as the official site, so an unconditional
+redirect would break the official site itself. The redirect is therefore
+conditioned on the host — it fires only on the legacy hostname.
 
-**The username rename (2026-12-16).** `lucasgabrieldevgg` became
-`lucsdevgg` across GitHub and Vercel: profile repo renamed, READMEs
-updated, portfolio live at the new domain with the old domain kept as an
-alias, Atlas republished under the new name, avatar copied over. Two
-restraints mattered: the Vercel team slug `lukepalys-projects` was
-explicitly NOT renamed, on Lucas's correction, and the Instagram handle
-stayed untouched. A rename is a list of things that change and things
-that must not — both halves need the owner's word.
+**An account rename.** A username change across code-hosting and deployment
+platforms means: profile repository renamed, READMEs updated, portfolio
+live at the new domain with the old domain kept as an alias, dependent
+sites republished under the new name, avatar copied over. Two restraints
+apply: a team slug that other things depend on is explicitly not renamed,
+and a social handle that was not part of the decision stays untouched. A
+rename is a list of things that change and things that must not — both
+halves need the owner's word.
 
-**GalaxyEdition rename (2026-12-17).** GalaxyCutAI became GalaxyEdition
-everywhere, including inside the app. Repos were renamed, 36 releases
-migrated, the update feed switched, the repo made public, the
-coordination room notified, and only then was the old releases repo
-deleted. "GalaxyCutAI" did not disappear from the world; it now names
-the Shorts feature inside the separate manual editor GalaxyCut, whose
-entry points were hidden with code and data preserved. Names are
-reassigned deliberately, not dropped.
+**An app rename.** A desktop editor is renamed everywhere, including inside
+the app. Repositories are renamed, the release history is migrated, the
+update feed is switched, collaborators are notified, and only then is the
+old releases repository retired. If the old name is reassigned to a feature
+inside a separate product, that reassignment is deliberate and documented,
+with code and data preserved. Names are reassigned deliberately, not
+dropped.
 
-**English renames without deletions (2026-12-17).** The i18n queue
-renamed `pausa-20` → `pause-20`, `portal-escolar-inteligente` →
-`living-school`, `imagens-aleatorias` → `window`, `mentalista` →
-`mentalist`, `semeador` → `sower`, `saladeagentes` → `agent-room` —
-verified, nothing deleted. One name was deliberately kept:
-`ponte-local`, for the collaborator's credit and fork. Projects whose
-clones were blocked stayed queued for one-by-one retry with Lucas,
-rather than being forced or dropped.
+**Language renames without deletions.** A queue of projects named in
+another language is renamed to English equivalents — each rename verified
+live, nothing deleted. A name may be deliberately kept, for example to
+preserve a collaborator's credit and fork. Items that cannot be processed
+yet stay queued for one-by-one retry with the owner, rather than being
+forced or dropped.
 
-**Deletions, done as decisions (2026-12-18).** Six Vercel projects were
-deleted at Lucas's decisions and verified gone: terrafirma-analises,
-english-trainer-cebrac (both Vercel-only, no repos — storefronts with no
-code home), compasso, lab-geometria, stream-z-deploy, and trophy-lucas
-(a broken, unused copy of someone else's trophy project, not in the
-profile README). In the same pass, `orbe-360` (private, still in
-progress) and `controle-viagens-heleno` (family, manual uploads, no
-repo) were left exactly as they were, by his instruction. That contrast
-is the standard: delete with a decision and proof, or leave alone —
-never tidy by vibes.
+**Deletions, done as decisions.** In a cleanup pass, obsolete deployments
+are deleted only by explicit owner decision and verified gone — including
+checking whether each one had a repository at all, since a deployment-only
+project is a storefront with no code home. In the same pass, a private
+in-progress project and a family project are left exactly as they are.
+That contrast is the standard: delete with a decision and proof, or leave
+alone — never tidy by vibes.
 
 ## Common mistakes
 
@@ -119,10 +111,3 @@ never tidy by vibes.
 - **Reporting a deletion without verifying it** — or deleting a
   deployment without checking whether a repo (the code's home) exists.
 
-## Sources
-
-Lucas's recorded standards and history (`MEMORY.md`,
-`memory/topics/github-projects.md`): 2026-12-16 username rename,
-2026-12-17 GalaxyEdition and English renames, 2026-12-18 launch package
-legacies and deletions. Atlas 0.7.9 `agent-pack/protocols/site-launch.md`
-(canonical URLs, redirects for old addresses).

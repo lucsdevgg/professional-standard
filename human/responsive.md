@@ -12,13 +12,13 @@ layout is the same product, composed for the screen it is on.
 ## Everything inside the visible area
 
 Nothing essential may live outside the viewport, under another element, or
-behind a horizontal scroll the person has to discover. The failures that
-taught this rule were concrete:
+behind a horizontal scroll the person has to discover. The failure modes
+are concrete:
 
 - A language selector rendered on top of the app logo.
 - Buttons pushed outside the visible screen.
-- A giant duplicate Export button at the bottom of GalaxyCut's mobile
-  editor, repeating what the toolbar already offered.
+- A giant duplicate Export button at the bottom of a mobile editor,
+  repeating what the toolbar already offered.
 
 Each one "fit" in the code. None of them worked on the screen a person
 actually held. Check the visible state, not the stylesheet.
@@ -27,7 +27,7 @@ actually held. Check the visible state, not the stylesheet.
 
 For tool-like apps, the reference is a professional mobile editor such as
 CapCut: controls where thumbs expect them, panels that behave like panels.
-In GalaxyCut that means:
+In a mobile editor that means:
 
 - Drawers open fully, scroll internally, and drag down to close.
 - The tablet toolbar either fits or scrolls with arrows on both sides —
@@ -58,12 +58,12 @@ reduce`), meaning stays and movement goes: replace travel, bounce, and
 morphing with an instant change or a short opacity fade, and never hide
 information behind an animation that no longer plays.
 
-Real example: Lucas's phone reports reduced motion, so his sites look
-static there. That is accepted — other devices animate, and the
-accessibility policy is not loosened to make one phone prettier. Verify
+Worked example: a phone that reports reduced motion shows the site as
+static. That is correct behaviour — other devices animate, and the
+accessibility policy is not loosened to make one device prettier. Verify
 both states: animated where allowed, calm and complete where reduced.
 
-Small transitions earn their place when they explain something: what
+Small transitions justify their place when they explain something: what
 changed, where it came from, or that the action worked. A menu that grows
 from its button explains its origin; a button that becomes its own progress
 indicator keeps the eyes where the action happened. Decoration that
@@ -72,14 +72,14 @@ explains nothing is noise at every size.
 ## Sound stays in the showcase
 
 Sounds belong on landing pages and initial screens only — never inside the
-app, and never a sound button overlapping app buttons. GalaxyCut's intro
-plays horizontally on every entry with a real click, a skip, and a sound
+app, and never a sound button overlapping app buttons. An editor's intro,
+for example, may play on entry with a real click, a skip, and a sound
 toggle; once inside the editor, the interface is quiet. On a small screen
 this matters double: every overlapping control steals space from the work.
 
 ## Verify before declaring done
 
-Responsive work is done only after personal verification across device
+Responsive work is done only after direct verification across device
 sizes — the whole set, not one screenshot. The person who built it checks:
 
 1. Phone portrait and landscape, tablet both ways, desktop, and a narrow

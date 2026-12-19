@@ -19,8 +19,8 @@ Every site gets a short, honest privacy page that matches its real
 behaviour: what is collected, why, and what is not collected. If nothing is
 collected, say exactly that, plainly.
 
-Atlas is the reference. It is a static site — no account, no server of its
-own, no telemetry, no analytics — and its privacy page says precisely that,
+Consider a static documentation site — no account, no server of its own,
+no telemetry, no analytics. Its privacy page says precisely that,
 plus the one true caveat: external links lead to third parties under their
 own rules. Nothing more, because nothing more happens. Its meta description
 carries the same truth: "no account, no server of its own, no telemetry,
@@ -45,9 +45,9 @@ look.
 
 An editor that calls an external media API, for example, has something real
 to disclose: that a third-party service is involved when the person chooses
-to use it, and under what limits. GalaxyCut's Pixabay integration is
-opt-in, with a fair per-user limit, a queue, and a bring-your-own-key
-tutorial — the disclosure and the behaviour are designed together, which is
+to use it, and under what limits. A media editor's Pixabay integration,
+for example, can be opt-in, with a fair per-user limit, a queue, and a
+bring-your-own-key tutorial — the disclosure and the behaviour are designed together, which is
 the point. Whatever the mechanism, the page must describe the mechanism
 that actually exists.
 
@@ -70,9 +70,9 @@ requires consent) arrives with it, not after it.
   to use: its own work, properly licensed material, or material whose
   licence terms (including attribution) are followed. "Found on the
   internet" is not a licence. Keep a note of where each asset came from.
-  The Anti-Algorithm skill in Atlas carries its credit line — adapted from
-  mankidev's work under the MIT License — because attribution is part of
-  using someone's work well.
+  Adapted material carries its credit line — for example, the
+  anti-algorithm method is adapted from mankidev's work under the MIT
+  License — because attribution is part of using someone's work well.
 - **No fake proof.** Never publish invented testimonials, ratings, user
   counts, or endorsements. Social proof is real, attributable, and current,
   or it is not shown.
@@ -85,8 +85,9 @@ requires consent) arrives with it, not after it.
   sector rules if content touches health, finance, or children. When a
   point carries real risk, ask a local professional instead of copying
   another site's pages.
-- **Teaching content must not teach wrong.** Lia's Libras signs are marked
-  as collected and awaiting validation by deaf people/interpreters, and
+- **Teaching content must not teach wrong.** In a sign-language teaching
+  app, signs not yet validated by deaf people/interpreters are marked as
+  collected and awaiting validation, and
   generated hand images are labelled as generated and in validation — never
   presented as the perfect sign. Honesty about validation state is part of
   legal-grade truthfulness wherever people learn or decide from the page.

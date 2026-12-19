@@ -1,6 +1,6 @@
 # Applying the Professional Standard (for agents)
 
-You are applying Lucas Gabriel's professional standard to a project. This
+You are applying the Professional Standard to a project. This
 file is your entry point. The standard is a living guide; the topic files
 beside this one are the rules.
 

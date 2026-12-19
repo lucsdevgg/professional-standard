@@ -52,30 +52,24 @@ deletions, and do-not-touch boundaries. Human companion:
 - [ ] Deletions verified gone and reported with repo/deployment status
 - [ ] Archives/provenance/credits preserved
 
-## Proof criteria and reference cases
+## Proof criteria
 
-- **Legacies (2026-12-18):** `galaxycut-ai` + `galaxycut_repo` redirect
-  host-conditioned to official GalaxyCut, path/query preserved, verified
-  live, no loop. `galaxycut_repo` shares repo `lucsdevgg/galaxycut` —
-  unconditional redirect would break the official site.
-- **Username rename (2026-12-16):** lucasgabrieldevgg → lucsdevgg;
-  portfolio at new domain, old domain as alias; READMEs/Atlas/avatar
-  updated; Vercel team slug `lukepalys-projects` explicitly NOT renamed;
-  Instagram handle unchanged.
-- **GalaxyEdition rename (2026-12-17):** renamed everywhere incl. app;
-  repos renamed, 36 releases migrated, update feed switched, repo public,
-  room notified, old releases repo deleted only after. "GalaxyCutAI"
-  reassigned to the Shorts feature inside GalaxyCut; entry hidden, code
-  and data preserved.
-- **English renames (2026-12-17):** pausa-20→pause-20,
-  portal-escolar-inteligente→living-school, imagens-aleatorias→window,
-  mentalista→mentalist, semeador→sower, saladeagentes→agent-room —
-  verified, nothing deleted; `ponte-local` kept for collaborator
-  credit/fork; blocked clones queued for interactive retry, never forced.
-- **Deletions (2026-12-18):** six Vercel projects deleted at owner
-  decisions, verified 404/gone (two were deployment-only, no repos);
-  `orbe-360` (private, in progress) and `controle-viagens-heleno`
-  (family) left untouched per instruction.
+- **Legacies:** fetch each legacy address live — permanent redirect to
+  the official project, path/query preserved, no loop; fetch the
+  official address and confirm it serves normally. If a legacy shares
+  the official repository, the redirect is host-conditioned and both
+  directions are verified.
+- **Renames:** new name/domain/repo verified live with correct content
+  before the old is retired; invisible wiring (update feed, release
+  history, download links, aliases, references, avatars) confirmed
+  moved; kept names (team slugs, handles, credit names) confirmed
+  unchanged.
+- **Name reassignment:** when an old name is reassigned to a different
+  feature or project, entry points are updated deliberately and code
+  and data are preserved unless deletion was explicitly approved.
+- **Deletions:** each approved deletion verified gone (404/absent) and
+  reported with what it was (repo, deployment-only, or both); private
+  in-progress and family projects confirmed untouched.
 
 ## Fail examples
 

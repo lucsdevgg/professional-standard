@@ -1,21 +1,22 @@
 # Contributing — a living guide
 
-This guide grows from real projects. A rule enters only after it was earned:
-something broke, a user noticed, a launch taught a lesson. Theory without a
-scar does not get in.
+This guide grows by method, not by opinion. A rule enters only when it can
+be supported by a concrete case: an observable failure, a measured result,
+or a worked example that shows the rule in operation.
 
-## How Lucas adds something new
+## How to add something new
 
-1. **Name the lesson in one sentence.** "The language selector must never
+1. **Name the rule in one sentence.** "The language selector must never
    cover the logo." If it cannot be said in one sentence, it is not ready.
 2. **Pick the topic** (or propose a new one). Topics are files, one per
    theme, in both doors.
 3. **Write both doors:**
    - `human/<topic>.md` — teach a person: why it matters, how to do it,
-     the real example where it was learned, common mistakes.
+     a worked example, common mistakes.
    - `ai/<topic>.md` — instruct an agent: executable rules, a checklist,
      and the proof criterion (what visible state proves it is done).
-4. **Add the example.** Every rule cites the project where it was learned.
+4. **Add the example.** Every rule includes a concrete example — a generic
+   scenario is enough; no personal or project history is required.
    No example, no rule.
 5. **Update the indexes:** README table, `llms.txt`, `ai/AGENTS.md` list.
 6. **Changelog entry** under Unreleased, then date it on release.
@@ -31,6 +32,6 @@ scar does not get in.
 
 ## For outside contributors
 
-Open an issue with the lesson, the project where you learned it, and which
-topic it belongs to. Pull requests that add both doors plus an example are
+Open an issue with the proposed rule, a concrete example that supports it,
+and which topic it belongs to. Pull requests that add both doors plus an example are
 the fastest to merge.

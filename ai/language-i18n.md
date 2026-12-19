@@ -6,9 +6,9 @@ Executable version of `human/language-i18n.md`.
 
 - Every app is 100% English originally and by default.
 - Other languages ship through a professional first-use language menu.
-- Public site in English; Portuguese (or other languages) in documents
-  where they serve their readers (reference: Atlas site English,
-  `README.pt-BR.md` in documents).
+- Public site in English; other languages in documents where they serve
+  their readers (e.g. an English site with a translated `README` beside
+  the original).
 
 ## Language menu requirements
 
@@ -16,7 +16,8 @@ Executable version of `human/language-i18n.md`.
 - [ ] Choice is saved (e.g. `localStorage`) and survives reload.
 - [ ] Settings contains a button to change language at any later time.
 - [ ] Selector NEVER overlaps the app logo, at any viewport size.
-      (Recorded real-device failure; treat as a hard gate.)
+      (Treat as a hard gate: verify on real proportions, not only in
+      code.)
 - [ ] The menu does not reappear after a saved choice.
 
 ## Translation completeness
@@ -38,10 +39,11 @@ Executable version of `human/language-i18n.md`.
 English-first yields to a known real user whose language is the product's
 language. The exception must be explainable in one sentence and recorded.
 
-Reference case: **Lia** (Libras teacher for the owner's mother) is pt-BR in
-the product by conscious exception; code/README technical English. Do not
-"fix" Lia to English-first, and do not generalize Lia into a pt-BR default
-for other apps.
+Example shape: a teaching app built for one known local user ships in
+that user's language in the product by conscious exception, while code
+and technical README stay English. Do not "fix" such an exception to
+English-first, and do not generalize it into a non-English default for
+other apps.
 
 ## Renames / old-language projects
 
@@ -50,8 +52,8 @@ for other apps.
 - Rename where possible; keep the old one until the new one is verified
   live; fate of the old one only with owner OK and proof beside it.
 - Old addresses redirect to the canonical new one; no competing duplicates,
-  no 404 for existing links (reference: `galaxycut-ai`, `galaxycut_repo`
-  → `galaxycut.vercel.app`, 308, no loop).
+  no 404 for existing links (permanent redirect, e.g. 308, verified with
+  no loop).
 
 ## Proof criteria — "done" definition
 

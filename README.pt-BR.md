@@ -3,17 +3,16 @@
 Um guia vivo pra entregar software que parece, lê e se comporta como se uma
 empresa grande tivesse feito — sem perder a essência do projeto.
 
-Não é teoria. Cada regra aqui foi conquistada entregando projetos reais:
-[Atlas](https://atlas-lg.vercel.app), GalaxyCut, GalaxyEdition, Lia e dezenas
-de sites menores. Quando uma regra existe, é porque quebrá-la já doeu uma
-vez: um botão sobre a logo, uma página de privacidade que mentia por
-copiar-e-colar, um site legado competindo com o oficial no Google, um
-"pronto" anunciado antes de o site no ar provar.
+Cada regra trata de um modo de falha concreto e observável: um botão sobre
+a logo, uma página de privacidade copiada de um produto sem relação, um
+site legado competindo com o oficial na busca, ou um "pronto" anunciado
+antes de o site no ar provar. O guia apresenta o método, o motivo por trás
+dele e a evidência de que foi aplicado.
 
 ## Duas portas, mesma casa
 
 - **Para pessoas** — [`human/`](human/) ensina o *porquê* e o *como*, com
-  exemplos reais e erros comuns. (Os guias estão em inglês, o padrão dos
+  exemplos trabalhados e erros comuns. (Os guias estão em inglês, o padrão dos
   projetos; este README é a porta em português.)
 - **Para agentes de IA** — [`ai/`](ai/) é o mesmo padrão como regras
   executáveis, checklists e critérios de prova. Aponte seu agente para
@@ -39,8 +38,9 @@ notam.
 
 ## Um guia vivo
 
-Este guia cresce. Quando uma lição nova é conquistada num projeto real, ela
-entra aqui como seção ou tema novo, nas duas portas. Veja
+Este guia cresce. Um método novo entra como seção ou tema novo, nas duas
+portas, quando pode ser enunciado como regra com exemplo concreto e
+critério de prova. Veja
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licença

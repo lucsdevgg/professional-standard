@@ -3,7 +3,7 @@
 Scope: genuinely open creative choices — ideas, names, titles, taglines,
 story beats, mechanics, visual direction, color, layout, creative copy.
 Human companion: `../human/writing-anti-generic.md`.
-Method adapted for Atlas from the Anti-Algorithm skill by mankidev
+Method adapted from the Anti-Algorithm skill by mankidev
 (github.com/mankidev/antialgorithm), MIT License, copyright (c) 2026
 mankidev. Keep this credit attached to adaptations.
 
@@ -86,8 +86,8 @@ If the main move matches your last off-default answer, it is a default.
 2. Is this what most people would make first? Yes → move it.
 3. One-sentence why, using a project fact? No → no reason yet.
 
-Reference cases: naming pass 2026-12-11/12 (imagens-aleatorias→Janela,
-portal escolar→Escola Viva, quiz→LOUSA, coach→RITMO, pausa-20→RESPIRO;
-later pause-20/window/living-school in English); 2026-12-18 launch
-package, where every llms.txt/title/meta/privacy text was written from
-that project's actual behaviour instead of a shared template.
+Worked shape: a naming pass where each name is justified by a fact of
+its project (what it does, where it lives, who it is for) rather than a
+category label; and a launch pass where every llms.txt/title/meta/
+privacy text is written from that project's actual behaviour instead of
+a shared template.

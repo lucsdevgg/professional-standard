@@ -2,9 +2,6 @@
 
 Scope: motion graphics, transitions, and explainers in Shorts/video, and
 nameable micro-transitions in web UI. Human companion: `../human/motion.md`.
-Source protocol: Atlas `agent-pack/protocols/motion-cinema.md` (companion
-skill lucsdevgg/motion 1.1.0, Video/Shorts track); micro-transitions from
-Atlas `agent-pack/protocols/site-launch.md`.
 
 ## Rules
 
@@ -96,8 +93,9 @@ stumbling; does the camera move because something happened?
 - Hard gates all pass: no invented data; text correct and legible on a
   phone; no face/caption occlusion; every piece has a nameable function
   and is editable; nothing outside the approved plan.
-- Reference case: highlight-sweep proof 2026-12-17 — deterministic
-  1080×1920/30fps MP4, marker 0→40% (140 ms)→85% (280 ms)→100% (420 ms)
-  then fully stopped, held to phrase end; tokens v0.1, explicitly not yet
-  approved in a real Short at that time. GalaxyEdition sequencing: motion
-  only after v16 correction, proven visually before entering the app.
+- Worked shape of a proof: a deterministic 1080×1920/30fps MP4 of one
+  piece (e.g. a highlight sweep: marker 0→40% in 140 ms →85% in 280 ms
+  →100% in 420 ms, then fully stopped, held to phrase end), tokens
+  versioned, status labelled candidate until approved in a real video.
+  Sequencing rule: corrections to existing material land before new
+  motion work starts.
