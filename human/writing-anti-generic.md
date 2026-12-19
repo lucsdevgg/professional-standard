@@ -7,9 +7,9 @@ It is the average of everything similar that already exists — which is
 exactly why the reader has seen it so many times. Generic writing is not
 a style problem; it is an information problem. A sentence that could move
 to another project unchanged tells the reader nothing about this one, and
-readers can tell. Lucas adopted this as a working skill in Atlas on
-2026-12-18, adapted with credit from mankidev's Anti-Algorithm skill
-(MIT License) — the credit stays attached wherever the method is used.
+readers can tell. This method is adapted with credit from mankidev's
+Anti-Algorithm skill (MIT License) — the credit stays attached wherever
+the method is used.
 
 This applies to genuinely open creative choices: names, titles, taglines,
 story beats, visual direction, creative copy. It does not override the
@@ -58,23 +58,20 @@ Standing rules always win; escape only through what is still open.
    long neutral list. Assume the owner already thought of the first idea
    in the field and the name built from the two most obvious words.
 
-## Real examples
+## Worked examples
 
-**Names from the thing itself.** In Lucas's 2026-12-11/12 repo
-professionalization, generic repository names were replaced with names
-drawn from what each app actually does: a random-images app became
-Janela ("window" — you look through it at a new picture), a school portal
-became Escola Viva, a quiz app became LOUSA ("chalkboard"), a coach app
-RITMO, a 20-minute pause app RESPIRO ("breath"). None of those names
-could be pasted onto the neighbouring project; each cites a fact about
-its own app. The later English rename pass kept the same discipline —
-`pausa-20` → `pause-20`, `imagens-aleatorias` → `window`,
-`portal-escolar-inteligente` → `living-school` — translation of a
-specific name, not a retreat to a generic one.
+**Names from the thing itself.** Generic repository names are replaced with
+names drawn from what each app actually does: a random-images app becomes
+"Window" (you look through it at a new picture), a school portal becomes
+"Living School", a quiz app "Chalkboard", a coach app "Rhythm", a
+20-minute pause app "Breath". None of those names could be pasted onto the
+neighbouring project; each cites a fact about its own app. A later
+language rename pass keeps the same discipline — translating a specific
+name, not retreating to a generic one.
 
-**Truthful small texts.** The 2026-12-18 launch package put `llms.txt`,
-titles, and meta descriptions on every live project. The rule that made
-it work was the anti-generic one applied to facts: each text describes
+**Truthful small texts.** A site launch pass puts `llms.txt`, titles, and
+meta descriptions on every live project. The rule that makes it work is
+the anti-generic one applied to facts: each text describes
 what that project actually does, verified against its code. A copied
 template claiming features the site does not have — or a privacy page
 copied from another project — is a defect, not a shortcut. The same
@@ -123,7 +120,6 @@ four sentences, with no extra notes they did not ask for.
 
 ## Sources
 
-Atlas 0.7.9 clone: `agent-pack/skills/anti-algorithm/SKILL.md` (adapted
-from mankidev, MIT). Lucas's recorded history (`MEMORY.md`,
-`memory/topics/github-projects.md`): 2026-12-11/12 naming pass,
-2026-12-17 English renames, 2026-12-18 launch package.
+Adapted from mankidev's Anti-Algorithm skill
+(github.com/mankidev/antialgorithm), MIT License, copyright (c) 2026
+mankidev.

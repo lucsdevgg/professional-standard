@@ -5,8 +5,8 @@ is, AI assistants cite it wrong, and a shared link shows a blank title. The
 launch foundation fixes that with four small, truthful files and honest page
 metadata. It is invisible when it works. Its absence is what people notice.
 
-Rule of thumb, from the Atlas launch protocol: **check everything, add only
-what the site's real behaviour requires.** A checklist is not a licence to
+Rule of thumb: **check everything, add only what the site's real behaviour
+requires.** A checklist is not a licence to
 add trackers, banners, or pages the site does not need.
 
 ## The four files
@@ -17,14 +17,14 @@ It lives at the site root, allows the pages that should be indexed, and
 points to the sitemap. It is a request to crawlers, not access control:
 never use it to "hide" a sensitive page.
 
-Atlas says it plainly, because Atlas is public on purpose:
+A public documentation site can say it plainly:
 
 ```text
-# ATLAS is public and meant to be read by agents and humans alike.
+# This site is public and meant to be read by agents and humans alike.
 User-agent: *
 Allow: /
 
-Sitemap: https://atlas-lg.vercel.app/sitemap.xml
+Sitemap: https://example.com/sitemap.xml
 ```
 
 ### `sitemap.xml` — the canonical list
@@ -42,8 +42,8 @@ and cite it correctly. Keep it factual and in sync with the real site. It is
 a summary, not marketing copy, and it must never promise features that do
 not exist.
 
-Atlas's `llms.txt` opens with what it is, its version, and where to start —
-then links protocols, skills, and professions, each with a one-line honest
+A well-formed `llms.txt` opens with what the site is, its version, and
+where to start — then links its key sections, each with a one-line honest
 description. An agent landing cold can orient itself from that file alone.
 
 ### Title and meta description — the face in search and shares
@@ -56,7 +56,7 @@ described honestly in two sentences, the page itself is probably unclear.
 Write these like a person, not a template. The anti-generic rule applies
 here too: if the sentence could move to another project unchanged, rewrite
 it until it could not. "The best platform for your needs" describes nothing.
-"ATLAS privacy: no account, no server of its own, no telemetry" describes
+"Documentation privacy: no account, no server, no telemetry" describes
 exactly one page in the world.
 
 ## Legacy addresses redirect; they do not compete
@@ -64,10 +64,9 @@ exactly one page in the world.
 When a project moves or gets renamed, the old address should send people to
 the official one — not sit there competing with it in search results.
 
-Real example: the legacy `galaxycut-ai` and `galaxycut_repo` sites now
-redirect (308) to the official GalaxyCut at `galaxycut.vercel.app`, with no
-SEO work on the legacies and no redirect loop. One canonical home, every old
-link still landing somewhere true.
+Worked example: two legacy sites for the same editor redirect (308) to the
+official address, with no SEO work on the legacies and no redirect loop.
+One canonical home, every old link still landing somewhere true.
 
 The same logic applies to domains: a platform subdomain such as
 `*.vercel.app` is fine to launch on. A custom domain is a deliberate owner
@@ -82,8 +81,8 @@ redirects to it.
   just on the developer's machine. Test with throttling.
 - Images are sized for how they are displayed and compressed; fonts are
   subset, system, or self-hosted where that keeps the build and the load
-  honest. (AgentForge's build was fixed by self-hosting its IBM Plex fonts
-  instead of depending on an external fetch.)
+  honest. Self-hosting fonts, for example, removes a build-time dependency
+  on an external fetch.
 - No layout jumps while loading: reserve space for images, embeds, and
   late-loading blocks so content does not move under the reader's finger.
 - Check speed again after every launch, not only before the first one.
@@ -106,9 +105,8 @@ mentions it. If the owner later chooses analytics, update the privacy page
 
 Sounds live on landing pages and initial screens — the showcase — never
 inside the app itself, and never on a button that overlaps the app's own
-controls. An intro can have a skip and a sound toggle, as GalaxyCut's
-horizontal intro does on every entry; the editor inside stays quiet so the
-person can work.
+controls. An editor intro can have a skip and a sound toggle on entry; the
+editor inside stays quiet so the person can work.
 
 ## Done means verified live
 
@@ -116,10 +114,10 @@ A launch item is done only when the file answers at the live address and
 describes the live site. Not when it exists in the repo. Not when the deploy
 says "success".
 
-Real example: `ponte-galaxycut`'s `robots.txt` first failed to deploy
-because the app lives in `relay/` while the platform looked at the repo
-root. The file existed; the live site did not serve it. It was only done
-after redeploying and verifying the live URL returned 200.
+Worked example: a relay service's `robots.txt` fails to deploy because the
+app lives in a subdirectory while the platform looks at the repository
+root. The file exists; the live site does not serve it. It is only done
+after redeploying and verifying the live URL returns 200.
 
 Before announcing:
 

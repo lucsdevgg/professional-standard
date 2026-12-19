@@ -1,8 +1,8 @@
 # Professional Standard
 
 > A living guide to shipping software that looks, reads, and behaves like a
-> big company made it, without losing the project's essence. Every rule was
-> earned shipping real projects (Atlas, GalaxyCut, GalaxyEdition, Lia).
+> big company made it, without losing the project's essence. Each rule
+> states a method, its rationale, and a proof criterion.
 > Two doors: human/ teaches people why and how; ai/ gives agents executable
 > rules, checklists, and proof criteria.
 
@@ -21,10 +21,9 @@
 
 ## For people
 
-- [Human guides](human/): the same topics taught with examples and common mistakes
+- [Human guides](human/): the same topics explained with examples and common mistakes
 
 ## Meta
 
 - Author: Lucas Gabriel (lucsdevgg)
 - License: CC-BY-4.0
-- Companion: Atlas, the agent reference house — https://atlas-lg.vercel.app
