@@ -43,4 +43,4 @@ The same topics explained with examples and common mistakes, on this site:
 - Author: Lucas Gabriel (lucsdevgg)
 - Repository: https://github.com/lucsdevgg/professional-standard (human/ teaches people, ai/ instructs agents)
 - License: CC-BY-4.0
-- Canonical domain: to be confirmed at deploy
+- Canonical domain: https://professional-standard-lg.vercel.app

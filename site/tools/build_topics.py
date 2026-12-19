@@ -17,9 +17,9 @@ SITE = Path(__file__).resolve().parent.parent
 ROOT = SITE.parent
 HUMAN = ROOT / "human"
 
-# Placeholder canonical domain — confirm at deploy time, then re-run.
-DOMAIN = "https://professional-standard-lukepalys-projects.vercel.app"
-# Assumed repo location (no git remote exists yet) — confirm before publishing.
+# Clean, short canonical domain (see human/site-launch.md: an ugly
+# team-suffix/preview/hash link is never the final public URL).
+DOMAIN = "https://professional-standard-lg.vercel.app"
 REPO = "https://github.com/lucsdevgg/professional-standard"
 LASTMOD = "2026-12-19"
 
@@ -328,7 +328,7 @@ The same topics explained with examples and common mistakes, on this site:
 - Author: Lucas Gabriel (lucsdevgg)
 - Repository: {REPO} (human/ teaches people, ai/ instructs agents)
 - License: CC-BY-4.0
-- Canonical domain: to be confirmed at deploy
+- Canonical domain: {DOMAIN}
 """
     (SITE / "llms.txt").write_text(text, encoding="utf-8")
     print("llms.txt")
@@ -337,7 +337,6 @@ The same topics explained with examples and common mistakes, on this site:
 def build_robots_sitemap() -> None:
     (SITE / "robots.txt").write_text(f"""# Professional Standard — public documentation, meant to be read by
 # people and agents alike.
-# NOTE: domain below is a placeholder; confirm it at deploy time.
 User-agent: *
 Allow: /
 
@@ -348,8 +347,6 @@ Sitemap: {DOMAIN}/sitemap.xml
     entries = "\n".join(
         f"  <url><loc>{u}</loc><lastmod>{LASTMOD}</lastmod></url>" for u in urls)
     (SITE / "sitemap.xml").write_text(f"""<?xml version="1.0" encoding="UTF-8"?>
-<!-- Placeholder domain {DOMAIN} — confirm at deploy time, then re-run
-     site/tools/build_topics.py with the real DOMAIN. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {entries}
 </urlset>
